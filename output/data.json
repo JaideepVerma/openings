@@ -213,21 +213,6 @@
     "id": 27,
     "company": "AMAZON",
     "industry": "FAANG",
-    "job_id": "10560170",
-    "role": "Program Manager II, BAR, BAR",
-    "description": "At Amazon, we are working to be the earth's most customer - centric company. If you would like to help us build the place that help customers get their issues resolved in the fastest time possible, this is your chance to make history. We are looking for an exceptional Risk Manager to join our BAR team to lead automation solution from scratch (LLM,ML model based, Python) . Our team supports and optimizes process across operations sites that help minimize defects and improve SX. We build new models and optimization tools that help to scale quality audit mechanism. Key job responsibilities Designing systems that increase critical-to-quality (CTQ) business needs by improving integration of people, materials, equipment, software, and finance. Leveraging and integrating advanced technology like LLM, Automations into process design to maximize return on investment and minimize costs. Innovating and designing new or improved processes to support the business needs. Conducting detailed process analysis including time and motion studies, and safety/ergonomic, process complexity, cost and environmental impact analysis. Recommending and implementing changes to procedures, work methods, and labor standards based on these analyses. Project and Change management from conception to completion. Build and publish critical data for understanding areas of financial opportunity and continuous improvement activity results, analyze root causes of difficult problems using statistical tools, and support the creation of reports and executive level documents. Experience working in or supporting a fast-paced operations environment About the team Business Assessment and Reinforcement (BAR) owns risk mining and audit for high judgement complex decisions including one way door inventory disposal and funds withholding decisions that routinely end in litigation. We support SPIV & FRM orgs to drive improvements in investigation judgement and accuracy in enforcement decisions along with driving innovation and business excellence based on inspection of operational processes and requirements from our partner teams. We implement ops efficiency solutions on behalf for ops and program teams by identifying and fixing gaps where confirmed bad actors have a good experience or good sellers have a bad experience.",
-    "responsibilities": "responsibilities",
-    "qualifications": "- 3+ years of program or project management experience - 3+ years of working cross functionally with tech and non-tech teams experience - 3+ years of defining and implementing process improvement initiatives using data and metrics experience - Bachelor's degree - Knowledge of Excel (Pivot Tables, VLookUps) at an advanced level and SQL - Experience defining program requirements and using data and metrics to determine improvements",
-    "location": "Hyderabad, Telangana, IND",
-    "posting_date": "21-09-2026",
-    "job_family": "Program Management",
-    "job_function": "Job-Function",
-    "apply_link": "https://amazon.jobs/en/jobs/10560170"
-  },
-  {
-    "id": 28,
-    "company": "AMAZON",
-    "industry": "FAANG",
     "job_id": "10558453",
     "role": "Applied Scientist II, Cross Border Science and Analytics",
     "description": "The Cross-Border (XB) Science & Analytics team is at the heart of Amazon's international marketplace expansion, powering science-driven solutions that enable customers across 20+ countries to discover and purchase products seamlessly across borders. Our work directly impacts millions in annualized business value through ML models, algorithms, and data-driven systems that solve some of Amazon's most complex cross-border challenges. We are a lean, high-impact team of scientists working across various programs spanning search ranking, demand forecasting, pricing optimization, product recommendations, language understanding, and generative AI. We partner closely with product, engineering, and business teams across Amazon's global retail organization to take science from ideation to production at scale. Key job responsibilities We are looking for a passionate and technically strong Applied Scientist to join our team. In this role, you will design, develop, and deploy machine learning models and algorithms that directly improve the cross-border shopping experience for millions of Amazon customers worldwide. You will work on challenging, ambiguous problems\u2014from improving search relevance across languages to building ML-powered pricing and recommendation systems\u2014with significant autonomy and end-to-end ownership. This is a hands-on, high-visibility role. You will publish your research internally and externally, collaborate with world-class scientists and engineers, and see your work go live across Amazon's global marketplaces. A day in the life Research & Experimentation Analyze large-scale datasets to identify patterns, formulate hypotheses, and design experiments Develop and iterate on ML models (deep learning, NLP, ranking, causal inference) to improve cross-border product discovery, relevance, and conversion Design and run A/B experiments on live traffic to measure model impact against business and customer metrics Building & Shipping Write production-quality code (Python, Java/Scala) and work with SDEs to deploy models into real-time and batch inference pipelines Build end-to-end ML pipelines\u2014from data ingestion and feature engineering to training, evaluation, and online serving Own model monitoring, performance debugging, and iterative improvements post-launch Collaboration & Communication Participate in weekly science syncs, design reviews, and cross-functional standups with product managers, engineers, and business stakeholders Translate business problems into well-defined science problems, and communicate results and trade-offs to both technical and non-technical audiences Contribute to technical documentation\u2014architecture wikis, experiment write-ups, and model cards Growth & Community Present at internal ML paper reading sessions and science forums Stay current with state-of-the-art research (NeurIPS, ICLR, ACL, KDD) and bring new ideas to the team Mentor junior scientists and interns; participate in hiring interviews and debriefs Publish findings in top-tier venues and file patents where applicable",
@@ -255,7 +240,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10612911"
   },
   {
-    "id": 29,
+    "id": 28,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10554136",
@@ -270,7 +255,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10554136"
   },
   {
-    "id": 30,
+    "id": 29,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10566507",
@@ -283,6 +268,21 @@
     "job_family": "Economist",
     "job_function": "Job-Function",
     "apply_link": "https://amazon.jobs/en/jobs/10566507"
+  },
+  {
+    "id": 30,
+    "company": "AMAZON",
+    "industry": "FAANG",
+    "job_id": "10551517",
+    "role": "Sr. Applied Scientist, Last Mile Science",
+    "description": "Have you ever ordered a product on Amazon and when that box with the smile arrived you wondered how it got to you so fast? Have you wondered where it came from and how much it cost Amazon to deliver it to you? If so, the WW Amazon Logistics, Business Analytics team is for you. We manage the delivery of tens of millions of products every week to Amazon\u2019s customers, achieving on-time delivery in a cost-effective manner. We are looking for an enthusiastic, customer obsessed, Sr. Applied Scientist with good analytical skills to help manage projects and operations, implement scheduling solutions, improve metrics, and develop scalable processes and tools. The primary role of an Operations Research Scientist within Amazon is to address business challenges through building a compelling case, and using data to influence change across the organization. This individual will be given responsibility on their first day to own those business challenges and the autonomy to think strategically and make data driven decisions. Decisions and tools made in this role will have significant impact to the customer experience, as it will have a major impact on how the final phase of delivery is done at Amazon. Ideal candidates will be a high potential, strategic and analytic graduate with a PhD in (Operations Research, Statistics, Engineering, and Supply Chain) ready for challenging opportunities in the core of our world class operations space. Great candidates have a history of operations research, and the ability to use data and research to make changes. This role requires robust program management skills and research science skills in order to act on research outcomes. This individual will need to be able to work with a team, but also be comfortable making decisions independently, in what is often times an ambiguous environment. Responsibilities may include: - Develop input and assumptions based preexisting models to estimate the costs and savings opportunities associated with varying levels of network growth and operations - Creating metrics to measure business performance, identify root causes and trends, and prescribe action plans - Managing multiple projects simultaneously - Working with technology teams and product managers to develop new tools and systems to support the growth of the business - Communicating with and supporting various internal stakeholders and external audiences",
+    "responsibilities": "responsibilities",
+    "qualifications": "- 5+ years of building machine learning models or developing algorithms for business application experience - PhD in engineering, technology, computer science, machine learning, robotics, operations research, statistics, mathematics or equivalent quantitative field, or Master's degree and 5+ years of building machine learning models for business application experience - Knowledge of programming languages such as C/C++, Python, Java or Perl - Experience with neural deep learning methods and machine learning",
+    "location": "Bengaluru, Karnataka, IND",
+    "posting_date": "17-09-2026",
+    "job_family": "Applied Science",
+    "job_function": "Job-Function",
+    "apply_link": "https://amazon.jobs/en/jobs/10551517"
   },
   {
     "id": 13,
@@ -885,22 +885,7 @@
     "apply_link": "https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549799918919"
   },
   {
-    "id": 5,
-    "company": "Barclays",
-    "industry": "Financial Services",
-    "job_id": "98136606352",
-    "role": "Records Management - AVP",
-    "description": "description...",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune, India",
-    "posting_date": "26-11-2026",
-    "job_family": "JobFamily...",
-    "job_function": "JobFunction...",
-    "apply_link": "https://search.jobs.barclays/job/pune/records-management-avp/13015/98136606352"
-  },
-  {
-    "id": 8,
+    "id": 7,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "103812862880",
@@ -915,7 +900,7 @@
     "apply_link": "https://search.jobs.barclays/job/noida/assistant-manager-data-and-risk-management/13015/103812862880"
   },
   {
-    "id": 9,
+    "id": 8,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "103200583984",
@@ -930,7 +915,7 @@
     "apply_link": "https://search.jobs.barclays/job/gurugram/fce-data-and-assurance-analyst-ba3/13015/103200583984"
   },
   {
-    "id": 10,
+    "id": 9,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "103136017632",
@@ -945,7 +930,7 @@
     "apply_link": "https://search.jobs.barclays/job/noida/insights-and-automation-fraud/13015/103136017632"
   },
   {
-    "id": 11,
+    "id": 10,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "102902144256",
@@ -960,7 +945,7 @@
     "apply_link": "https://search.jobs.barclays/job/pune/fincrime-data-analyst-lead/13015/102902144256"
   },
   {
-    "id": 12,
+    "id": 11,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "102587102336",
@@ -975,7 +960,7 @@
     "apply_link": "https://search.jobs.barclays/job/pune/vice-president-data-architect/13015/102587102336"
   },
   {
-    "id": 13,
+    "id": 12,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "100977449680",
@@ -1005,7 +990,7 @@
     "apply_link": "https://search.jobs.barclays/job/gurugram/data-scientist/13015/98815634656"
   },
   {
-    "id": 7,
+    "id": 6,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "94069401600",
@@ -1050,7 +1035,7 @@
     "apply_link": "https://search.jobs.barclays/job/gurugram/decision-analyst/13015/98506870896"
   },
   {
-    "id": 6,
+    "id": 5,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "95050023888",
@@ -1083,21 +1068,6 @@
     "id": 1,
     "company": "JPMC",
     "industry": "Financial Services",
-    "job_id": "210789225",
-    "role": "Lead Software Engineer- Java",
-    "description": "Carry out critical tech solutions across multiple technical areas as an integral part of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "28-11-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789225"
-  },
-  {
-    "id": 2,
-    "company": "JPMC",
-    "industry": "Financial Services",
     "job_id": "210812263",
     "role": "Associate - Business Management Associate, Operations Analytics and Transformation",
     "description": "Support operations strategy with analytics, reporting controls, automation, and stakeholder coordination across regions.\n\n",
@@ -1110,7 +1080,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812263"
   },
   {
-    "id": 3,
+    "id": 2,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210776310",
@@ -1125,7 +1095,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210776310"
   },
   {
-    "id": 4,
+    "id": 3,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210787665",
@@ -1140,7 +1110,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787665"
   },
   {
-    "id": 5,
+    "id": 4,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210790224",
@@ -1155,7 +1125,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790224"
   },
   {
-    "id": 6,
+    "id": 5,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210801406",
@@ -1170,7 +1140,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801406"
   },
   {
-    "id": 7,
+    "id": 6,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210803212",
@@ -1185,7 +1155,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803212"
   },
   {
-    "id": 8,
+    "id": 7,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210806703",
@@ -1200,7 +1170,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806703"
   },
   {
-    "id": 9,
+    "id": 8,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210807831",
@@ -1215,7 +1185,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807831"
   },
   {
-    "id": 10,
+    "id": 9,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210808780",
@@ -1230,7 +1200,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808780"
   },
   {
-    "id": 11,
+    "id": 10,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809968",
@@ -1245,7 +1215,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809968"
   },
   {
-    "id": 12,
+    "id": 11,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810487",
@@ -1260,7 +1230,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810487"
   },
   {
-    "id": 13,
+    "id": 12,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812260",
@@ -1275,7 +1245,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812260"
   },
   {
-    "id": 14,
+    "id": 13,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812421",
@@ -1290,7 +1260,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812421"
   },
   {
-    "id": 15,
+    "id": 14,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210805374",
@@ -1305,7 +1275,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805374"
   },
   {
-    "id": 16,
+    "id": 15,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809548",
@@ -1320,7 +1290,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809548"
   },
   {
-    "id": 17,
+    "id": 16,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210811622",
@@ -1335,7 +1305,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811622"
   },
   {
-    "id": 18,
+    "id": 17,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812252",
@@ -1350,7 +1320,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812252"
   },
   {
-    "id": 19,
+    "id": 18,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812489",
@@ -1365,7 +1335,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812489"
   },
   {
-    "id": 20,
+    "id": 19,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210803754",
@@ -1380,7 +1350,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803754"
   },
   {
-    "id": 21,
+    "id": 20,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210799154",
@@ -1395,7 +1365,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799154"
   },
   {
-    "id": 22,
+    "id": 21,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210803542",
@@ -1410,7 +1380,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803542"
   },
   {
-    "id": 23,
+    "id": 22,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210804812",
@@ -1425,7 +1395,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210804812"
   },
   {
-    "id": 24,
+    "id": 23,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810729",
@@ -1440,7 +1410,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810729"
   },
   {
-    "id": 25,
+    "id": 24,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210811522",
@@ -1455,7 +1425,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811522"
   },
   {
-    "id": 26,
+    "id": 25,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812226",
@@ -1470,7 +1440,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812226"
   },
   {
-    "id": 27,
+    "id": 26,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210793421",
@@ -1485,7 +1455,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793421"
   },
   {
-    "id": 28,
+    "id": 27,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210808198",
@@ -1500,7 +1470,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808198"
   },
   {
-    "id": 29,
+    "id": 28,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809554",
@@ -1515,7 +1485,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809554"
   },
   {
-    "id": 30,
+    "id": 29,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809564",
@@ -1530,7 +1500,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809564"
   },
   {
-    "id": 31,
+    "id": 30,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809593",
@@ -1545,7 +1515,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809593"
   },
   {
-    "id": 32,
+    "id": 31,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810376",
@@ -1560,7 +1530,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810376"
   },
   {
-    "id": 33,
+    "id": 32,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810756",
@@ -1575,7 +1545,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810756"
   },
   {
-    "id": 34,
+    "id": 33,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210811535",
@@ -1590,7 +1560,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811535"
   },
   {
-    "id": 35,
+    "id": 34,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210755322",
@@ -1603,6 +1573,21 @@
     "job_family": "Software Engineering",
     "job_function": "Technology",
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210755322"
+  },
+  {
+    "id": 35,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210789749",
+    "role": "Software Engineer III - Java Backend, AWS, Kafka",
+    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "23-11-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210789749"
   },
   {
     "id": 1,
@@ -1638,21 +1623,6 @@
     "id": 3,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
-    "job_id": "R-292939",
-    "role": "Senior Software Engineer",
-    "description": "Join our team as a Senior Software Engineer, where you will design and maintain Java-based backend services and contribute to technical architecture decisions. You will translate business requirements into secure, efficient solutions. Ideal candidates have significant experience in Java platform engineering and distributed systems.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "27-11-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-292939"
-  },
-  {
-    "id": 4,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
     "job_id": "R-292460",
     "role": "Vice President, Data Engineering",
     "description": "Become part of our team as Vice President, Data Engineering, leading the strategic and operational modernisation of Mastercard\u2019s enterprise-wide Data Platform. Drive innovation in data engineering, oversee multi-agent ETL platforms, and collaborate with cross-functional teams. Ideal for experienced leaders with a strong background in data platforms and automation.",
@@ -1665,7 +1635,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292460"
   },
   {
-    "id": 5,
+    "id": 4,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289611",
@@ -1680,7 +1650,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289611"
   },
   {
-    "id": 6,
+    "id": 5,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292056",
@@ -1695,7 +1665,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292056"
   },
   {
-    "id": 7,
+    "id": 6,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294727",
@@ -1710,7 +1680,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294727"
   },
   {
-    "id": 8,
+    "id": 7,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292055",
@@ -1725,7 +1695,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292055"
   },
   {
-    "id": 9,
+    "id": 8,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293572",
@@ -1740,7 +1710,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293572"
   },
   {
-    "id": 10,
+    "id": 9,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289580",
@@ -1755,7 +1725,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289580"
   },
   {
-    "id": 11,
+    "id": 10,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293851",
@@ -1770,7 +1740,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293851"
   },
   {
-    "id": 12,
+    "id": 11,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-282720",
@@ -1785,7 +1755,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-282720"
   },
   {
-    "id": 13,
+    "id": 12,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289610",
@@ -1800,7 +1770,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289610"
   },
   {
-    "id": 14,
+    "id": 13,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292040",
@@ -1815,7 +1785,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292040"
   },
   {
-    "id": 15,
+    "id": 14,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293011",
@@ -1830,7 +1800,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293011"
   },
   {
-    "id": 16,
+    "id": 15,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289181",
@@ -1845,7 +1815,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289181"
   },
   {
-    "id": 17,
+    "id": 16,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292524",
@@ -1860,7 +1830,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292524"
   },
   {
-    "id": 18,
+    "id": 17,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294383",
@@ -1875,7 +1845,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294383"
   },
   {
-    "id": 19,
+    "id": 18,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293140",
@@ -1890,7 +1860,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293140"
   },
   {
-    "id": 20,
+    "id": 19,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293582",
@@ -1903,5 +1873,20 @@
     "job_family": "Customer Success",
     "job_function": "JobFunction",
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293582"
+  },
+  {
+    "id": 20,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-294147",
+    "role": "Lead Software Engineer - Java Spring Boot, Kafka and Event-Driven Architecture",
+    "description": "Become part of our team as a Lead Software Engineer, driving the design and development of secure, scalable payment-network solutions using Java, Spring Boot, Kafka, and event-driven architecture. Lead technical initiatives and mentor team members, ideal for experienced engineers with strong expertise in microservices and cloud-native platforms.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "25-11-2026",
+    "job_family": "Engineering",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-294147"
   }
 ]
