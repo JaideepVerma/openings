@@ -2115,7 +2115,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809173"
   },
   {
-    "id": 18,
+    "id": 15,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289583",
@@ -2130,7 +2130,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289583"
   },
   {
-    "id": 19,
+    "id": 16,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292041",
@@ -2145,7 +2145,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292041"
   },
   {
-    "id": 20,
+    "id": 17,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292042",
@@ -2160,22 +2160,52 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292042"
   },
   {
-    "id": 1,
+    "id": 18,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
-    "job_id": "R-291731",
-    "role": "Senior Software Engineer",
-    "description": "We are recruiting a Senior Software Engineer to drive customer experience strategy and deliver innovative solutions. You will lead full stack development using Java and Spring Boot, ensuring code quality and collaborating with cross-functional teams. Ideal for experienced professionals with strong technical and mentoring skills.",
+    "job_id": "R-288513",
+    "role": "Manager, Risk Management",
+    "description": "Exciting opportunity for a Manager, Risk Management to play a key role in safeguarding Mastercard\u2019s global payments ecosystem. Oversee credit and counterparty risk assessments across diverse financial participants. Ideal for professionals with strong credit risk expertise and experience in financial institutions.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "30-11-2026",
+    "job_family": "Finance",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-288513"
+  },
+  {
+    "id": 19,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-292034",
+    "role": "Senior Data Engineer-4",
+    "description": "We are looking for a Senior Data Engineer to lead the design and delivery of complex data pipelines, mentoring peers and driving technical excellence. The role requires deep expertise in Databricks, Spark, Python, and cloud infrastructure, ideal for experienced professionals with a strong background in data engineering.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Hyderabad",
+    "posting_date": "30-11-2026",
+    "job_family": "AI & Data",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-292034"
+  },
+  {
+    "id": 20,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-291718",
+    "role": "Job Title Software Engineer II",
+    "description": "Join us as a Software Engineer II to drive customer experience strategy by translating complex requirements into robust solutions. Collaborate with cross-functional teams, participate in code reviews, and contribute to high-quality product development. Ideal for candidates with strong analytical skills and experience in C, C++, and Unix environments.",
     "responsibilities": "responsibilities",
     "qualifications": "qualifications",
     "location": "Pune",
-    "posting_date": "04-12-2026",
+    "posting_date": "30-11-2026",
     "job_family": "Engineering",
     "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-291731"
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-291718"
   },
   {
-    "id": 2,
+    "id": 1,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292945",
@@ -2190,7 +2220,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292945"
   },
   {
-    "id": 3,
+    "id": 2,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293579",
@@ -2205,7 +2235,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293579"
   },
   {
-    "id": 4,
+    "id": 3,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-274374",
@@ -2220,7 +2250,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-274374"
   },
   {
-    "id": 5,
+    "id": 4,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293570",
@@ -2235,7 +2265,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293570"
   },
   {
-    "id": 6,
+    "id": 5,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289596",
@@ -2250,7 +2280,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289596"
   },
   {
-    "id": 7,
+    "id": 6,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293737",
@@ -2265,22 +2295,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293737"
   },
   {
-    "id": 8,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-293844",
-    "role": "Senior Technical Program Manager, Data Science",
-    "description": "Become part of our team as a Senior Technical Program Manager, Data Science, leading the delivery of innovative, data-driven solutions. Oversee end-to-end execution of complex initiatives, ensuring alignment across engineering, product, and stakeholder teams. Ideal for experienced professionals with strong technical leadership and programme management expertise.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "03-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-293844"
-  },
-  {
-    "id": 9,
+    "id": 7,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292842",
@@ -2295,7 +2310,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292842"
   },
   {
-    "id": 10,
+    "id": 8,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-291715",
@@ -2310,22 +2325,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-291715"
   },
   {
-    "id": 11,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-294575",
-    "role": "Senior Specialist, Product Operations - Customer Experience (Payments)",
-    "description": "Exciting opportunity for a Senior Specialist, Product Operations - Customer Experience (Payments) to drive product strategy and execution for Mastercard\u2019s global payments network. Lead customer onboarding, collaborate with cross-functional teams, and deliver market-leading solutions. Ideal for candidates with deep payments industry expertise and strong analytical and communication skills.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "02-12-2026",
-    "job_family": "Product",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-294575"
-  },
-  {
-    "id": 12,
+    "id": 9,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289419",
@@ -2340,7 +2340,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289419"
   },
   {
-    "id": 13,
+    "id": 10,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-290805",
@@ -2355,7 +2355,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-290805"
   },
   {
-    "id": 14,
+    "id": 11,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293551",
@@ -2370,7 +2370,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293551"
   },
   {
-    "id": 15,
+    "id": 12,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-287847",
@@ -2385,7 +2385,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-287847"
   },
   {
-    "id": 16,
+    "id": 13,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294786",
@@ -2400,7 +2400,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294786"
   },
   {
-    "id": 17,
+    "id": 14,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289579",
