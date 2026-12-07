@@ -450,7 +450,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10596214"
   },
   {
-    "id": 6,
+    "id": 7,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "90357",
@@ -465,7 +465,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/90357"
   },
   {
-    "id": 7,
+    "id": 8,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "89136",
@@ -480,7 +480,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/89136"
   },
   {
-    "id": 8,
+    "id": 9,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "63509",
@@ -495,7 +495,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/63509"
   },
   {
-    "id": 9,
+    "id": 10,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "24154",
@@ -510,26 +510,11 @@
     "apply_link": "https://jobs.zs.com/all/jobs/24154"
   },
   {
-    "id": 10,
-    "company": "ZS",
-    "industry": "Business Consulting and Services",
-    "job_id": "89373",
-    "role": "Senior Technical Support Associate",
-    "description": "description",
-    "responsibilities": "resp1",
-    "qualifications": "resp2",
-    "location": "Pune",
-    "posting_date": "24-11-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://jobs.zs.com/all/jobs/89373"
-  },
-  {
     "id": 1,
     "company": "ZS",
     "industry": "Business Consulting and Services",
-    "job_id": "68252",
-    "role": "Business Technology Solutions Associate_MPT",
+    "job_id": "91017",
+    "role": "Senior Offensive Security Analyst",
     "description": "description",
     "responsibilities": "resp1",
     "qualifications": "resp2",
@@ -537,10 +522,25 @@
     "posting_date": "07-12-2026",
     "job_family": "JobFamily",
     "job_function": "JobFunction",
-    "apply_link": "https://jobs.zs.com/all/jobs/68252"
+    "apply_link": "https://jobs.zs.com/all/jobs/91017"
   },
   {
     "id": 2,
+    "company": "ZS",
+    "industry": "Business Consulting and Services",
+    "job_id": "68253",
+    "role": "Business Technology Solutions Associate Consultant_MPT",
+    "description": "description",
+    "responsibilities": "resp1",
+    "qualifications": "resp2",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://jobs.zs.com/all/jobs/68253"
+  },
+  {
+    "id": 3,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "68118",
@@ -555,7 +555,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/68118"
   },
   {
-    "id": 3,
+    "id": 4,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "68247",
@@ -570,7 +570,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/68247"
   },
   {
-    "id": 4,
+    "id": 5,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "68246",
@@ -585,7 +585,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/68246"
   },
   {
-    "id": 5,
+    "id": 6,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "88839",
@@ -603,6 +603,66 @@
     "id": 1,
     "company": "Wells Fargo",
     "industry": "Financial Services",
+    "job_id": "R-584607",
+    "role": "Systems Operations Manager - CI/CD Platform",
+    "description": "description",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Hyderabad, India",
+    "posting_date": "07-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Systems-Operations-Manager---CI-CD-Platform_R-584607"
+  },
+  {
+    "id": 2,
+    "company": "Wells Fargo",
+    "industry": "Financial Services",
+    "job_id": "R-574533",
+    "role": "Senior Lead Quantitative Analytics Specialist- AI & ML Specialist",
+    "description": "description",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Bengaluru, India",
+    "posting_date": "07-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Lead-Quantitative-Analytics-Specialist--AI---ML-Specialist_R-574533"
+  },
+  {
+    "id": 3,
+    "company": "Wells Fargo",
+    "industry": "Financial Services",
+    "job_id": "R-585282",
+    "role": "Systems Operations Sr Manager - Platform Support/ SRE",
+    "description": "description",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Bengaluru, India",
+    "posting_date": "07-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Systems-Operations-Sr-Manager---Platform-Support--SRE_R-585282-1"
+  },
+  {
+    "id": 4,
+    "company": "Wells Fargo",
+    "industry": "Financial Services",
+    "job_id": "R-573836",
+    "role": "Systems Operations Senior Manager -  Production Operations, AIOps, MLOps",
+    "description": "description",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Bengaluru, India",
+    "posting_date": "07-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Systems-Operations-Senior-Manager----Production-Operations--AIOps--MLOps_R-573836-1"
+  },
+  {
+    "id": 5,
+    "company": "Wells Fargo",
+    "industry": "Financial Services",
     "job_id": "R-575951",
     "role": "Lead Software Engineer_Sring boot, Angular, React, Gen AI",
     "description": "description",
@@ -615,7 +675,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-575951"
   },
   {
-    "id": 2,
+    "id": 6,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-590707",
@@ -630,7 +690,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Systems-Operations-Engineer_R-590707"
   },
   {
-    "id": 3,
+    "id": 7,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-563386",
@@ -645,7 +705,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Lead-Systems-Operations-Engineer_R-563386"
   },
   {
-    "id": 4,
+    "id": 8,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-576548",
@@ -660,7 +720,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Quantitative-Analytics-Specialist_R-576548"
   },
   {
-    "id": 5,
+    "id": 9,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-569713",
@@ -675,7 +735,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Information-Security-Senior-Manager_R-569713"
   },
   {
-    "id": 6,
+    "id": 10,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-569017",
@@ -690,7 +750,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Software-Engineer---Java-Developer---Spark_R-569017"
   },
   {
-    "id": 7,
+    "id": 11,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-574173",
@@ -705,22 +765,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Analytics-Manager---CIB_R-574173"
   },
   {
-    "id": 8,
-    "company": "Wells Fargo",
-    "industry": "Financial Services",
-    "job_id": "R-586389",
-    "role": "Lead Business Execution Consultant",
-    "description": "description",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Bengaluru, India",
-    "posting_date": "04-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Business-Execution-Consultant_R-586389-1"
-  },
-  {
-    "id": 9,
+    "id": 12,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-588758",
@@ -735,7 +780,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Specialty-Software-Engineer---SRE--DevOps--Agentic-AI--Python_R-588758"
   },
   {
-    "id": 10,
+    "id": 13,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-570006",
@@ -750,7 +795,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Infrastructure-Engineer_R-570006"
   },
   {
-    "id": 11,
+    "id": 14,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-586390",
@@ -765,7 +810,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Execution-Consultant_R-586390-1"
   },
   {
-    "id": 12,
+    "id": 15,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-573775",
@@ -780,7 +825,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer--Observability--Python--MongoDB--AI-Framework-_R-573775"
   },
   {
-    "id": 13,
+    "id": 16,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-544124",
@@ -795,7 +840,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Software-Senior-Engineering-Manager_R-544124"
   },
   {
-    "id": 14,
+    "id": 17,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-589924",
@@ -810,7 +855,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Gen-AI--Agentic-AI--LLM--RAG_R-589924"
   },
   {
-    "id": 15,
+    "id": 18,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-562055",
@@ -825,7 +870,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer_R-562055"
   },
   {
-    "id": 16,
+    "id": 19,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-536227",
@@ -840,22 +885,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Intelligence-Consultant_R-536227"
   },
   {
-    "id": 17,
-    "company": "Wells Fargo",
-    "industry": "Financial Services",
-    "job_id": "R-562151",
-    "role": "Senior Technology Business Systems Consultant",
-    "description": "description",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Bengaluru, India",
-    "posting_date": "03-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Technology-Business-Systems-Consultant_R-562151"
-  },
-  {
-    "id": 18,
+    "id": 20,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-588466",
@@ -870,7 +900,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Observability--Python--MongoDB--AI-Framework_R-588466"
   },
   {
-    "id": 19,
+    "id": 21,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-585255",
@@ -885,7 +915,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Lead-Software-Engineer---Java-with-React-JS_R-585255"
   },
   {
-    "id": 20,
+    "id": 22,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584085",
@@ -900,7 +930,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Execution-Consultant_R-584085"
   },
   {
-    "id": 21,
+    "id": 23,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584069",
@@ -915,7 +945,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Execution-Consultant_R-584069-1"
   },
   {
-    "id": 22,
+    "id": 24,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584081",
@@ -930,7 +960,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Execution-Consultant_R-584081"
   },
   {
-    "id": 23,
+    "id": 25,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584078",
@@ -945,7 +975,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Senior-Business-Execution-Consultant_R-584078"
   },
   {
-    "id": 24,
+    "id": 26,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584076",
@@ -960,7 +990,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Business-Execution-Consultant_R-584076"
   },
   {
-    "id": 25,
+    "id": 27,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584079",
@@ -975,7 +1005,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Business-Execution-Consultant_R-584079"
   },
   {
-    "id": 26,
+    "id": 28,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584083",
@@ -990,7 +1020,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584083"
   },
   {
-    "id": 27,
+    "id": 29,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584074",
@@ -1005,7 +1035,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584074"
   },
   {
-    "id": 28,
+    "id": 30,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584075",
@@ -1020,7 +1050,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584075"
   },
   {
-    "id": 29,
+    "id": 31,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584080",
@@ -1035,7 +1065,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584080"
   },
   {
-    "id": 30,
+    "id": 32,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584089",
@@ -1050,7 +1080,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584089"
   },
   {
-    "id": 31,
+    "id": 33,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584088",
@@ -1065,7 +1095,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584088-1"
   },
   {
-    "id": 32,
+    "id": 34,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584058",
@@ -1080,7 +1110,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584058"
   },
   {
-    "id": 33,
+    "id": 35,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584086",
@@ -1095,7 +1125,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584086"
   },
   {
-    "id": 34,
+    "id": 36,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584087",
@@ -1110,7 +1140,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584087"
   },
   {
-    "id": 35,
+    "id": 37,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-584082",
@@ -1125,7 +1155,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Business-Execution-Consultant_R-584082"
   },
   {
-    "id": 36,
+    "id": 38,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-589650",
@@ -1140,7 +1170,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Senior-Software-Engineer---Senior-AI-Engineer_R-589650"
   },
   {
-    "id": 37,
+    "id": 39,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-586375",
@@ -1155,7 +1185,7 @@
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Hyderabad-India/Business-Execution-Consultant-US-Benefits-Controls--Total-Rewards-_R-586375"
   },
   {
-    "id": 38,
+    "id": 40,
     "company": "Wells Fargo",
     "industry": "Financial Services",
     "job_id": "R-589447",
@@ -1168,36 +1198,6 @@
     "job_family": "JobFamily",
     "job_function": "JobFunction",
     "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-589447"
-  },
-  {
-    "id": 39,
-    "company": "Wells Fargo",
-    "industry": "Financial Services",
-    "job_id": "R-589634",
-    "role": "Lead Data Product Management Consultant",
-    "description": "description",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Bengaluru, India",
-    "posting_date": "03-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Lead-Data-Product-Management-Consultant_R-589634"
-  },
-  {
-    "id": 40,
-    "company": "Wells Fargo",
-    "industry": "Financial Services",
-    "job_id": "R-588235",
-    "role": "Data Product Management Consultant",
-    "description": "description",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Bengaluru, India",
-    "posting_date": "03-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://wd1.myworkdaysite.com/recruiting/wf/WellsFargoJobs/job/Bengaluru-India/Data-Product-Management-Consultant_R-588235"
   },
   {
     "id": 4,
@@ -1383,21 +1383,6 @@
     "id": 11,
     "company": "ADOBE",
     "industry": "FAANG",
-    "job_id": "R172286",
-    "role": "Computer Scientist - II",
-    "description": "description",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Noida",
-    "posting_date": "16-11-2026",
-    "job_family": "Design",
-    "job_function": "JobFunction",
-    "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist---II_R172286/apply"
-  },
-  {
-    "id": 12,
-    "company": "ADOBE",
-    "industry": "FAANG",
     "job_id": "R172248",
     "role": "Computer Scientist 2",
     "description": "description",
@@ -1408,6 +1393,21 @@
     "job_family": "Design",
     "job_function": "JobFunction",
     "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Software-Development-Engineer-4_R172248/apply"
+  },
+  {
+    "id": 12,
+    "company": "ADOBE",
+    "industry": "FAANG",
+    "job_id": "R172286",
+    "role": "Computer Scientist - II",
+    "description": "description",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Noida",
+    "posting_date": "16-11-2026",
+    "job_family": "Design",
+    "job_function": "JobFunction",
+    "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist---II_R172286/apply"
   },
   {
     "id": 13,
@@ -1485,7 +1485,7 @@
     "apply_link": "https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549799918919"
   },
   {
-    "id": 2,
+    "id": 3,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "103826303312",
@@ -1503,6 +1503,21 @@
     "id": 1,
     "company": "Barclays",
     "industry": "Financial Services",
+    "job_id": "94817767152",
+    "role": "Data Risk Management \u2013 AVP",
+    "description": "description...",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Noida, India",
+    "posting_date": "06-12-2026",
+    "job_family": "JobFamily...",
+    "job_function": "JobFunction...",
+    "apply_link": "https://search.jobs.barclays/job/noida/data-risk-management-avp/13015/94817767152"
+  },
+  {
+    "id": 2,
+    "company": "Barclays",
+    "industry": "Financial Services",
     "job_id": "90610471776",
     "role": "MLOps Engineer",
     "description": "description...",
@@ -1515,7 +1530,7 @@
     "apply_link": "https://search.jobs.barclays/job/noida/mlops-engineer/13015/90610471776"
   },
   {
-    "id": 3,
+    "id": 4,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "100798317776",
@@ -1563,6 +1578,51 @@
     "id": 3,
     "company": "JPMC",
     "industry": "Financial Services",
+    "job_id": "210800810",
+    "role": "Senior Lead Software Engineer",
+    "description": "Drive significant business impact and tackle a diverse array of challenges that span multiple technologies and applications",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Bengaluru, Karnataka, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210800810"
+  },
+  {
+    "id": 4,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210802833",
+    "role": "Lead Software Engineer - Java, Cloud, AI Business Banking",
+    "description": "Carry out critical tech solutions across multiple technical areas as an integral part of an agile team",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802833"
+  },
+  {
+    "id": 5,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210806214",
+    "role": "Manager of Software Engineering - Java, SQL, React",
+    "description": "Lead multiple teams, manage day-to-day implementation activities, and set overall guidance for team output, practices and collaboration",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Mumbai, Maharashtra, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806214"
+  },
+  {
+    "id": 6,
+    "company": "JPMC",
+    "industry": "Financial Services",
     "job_id": "210809529",
     "role": "Director of Software Engineering",
     "description": "Drive innovation and solution delivery while leading a technical area and serving as a primary decision maker for your teams",
@@ -1575,7 +1635,22 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809529"
   },
   {
-    "id": 4,
+    "id": 7,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210810302",
+    "role": "Site Reliability Engineer II",
+    "description": "Work in technology while increasing your knowledge and skillsets at one of the world's leading organizations",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Bengaluru, Karnataka, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810302"
+  },
+  {
+    "id": 8,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810470",
@@ -1590,7 +1665,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810470"
   },
   {
-    "id": 5,
+    "id": 9,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812434",
@@ -1605,7 +1680,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812434"
   },
   {
-    "id": 6,
+    "id": 10,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812489",
@@ -1620,7 +1695,22 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812489"
   },
   {
-    "id": 7,
+    "id": 11,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210812500",
+    "role": "Director of Software Engineering - Planning & Forecasting, Data Engineering, Java/Python",
+    "description": "Drive innovation and solution delivery while leading a technical area and serving as a primary decision maker for your teams",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Mumbai, Maharashtra, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812500"
+  },
+  {
+    "id": 12,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812578",
@@ -1635,7 +1725,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812578"
   },
   {
-    "id": 8,
+    "id": 13,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812758",
@@ -1650,7 +1740,22 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812758"
   },
   {
-    "id": 9,
+    "id": 14,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210813128",
+    "role": "Lead Software Engineer - Python, AWS, AI",
+    "description": "Lead Software Engineer building secure, scalable Python-based data and AI solutions",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Mumbai, Maharashtra, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813128"
+  },
+  {
+    "id": 15,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210813887",
@@ -1665,7 +1770,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813887"
   },
   {
-    "id": 10,
+    "id": 16,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210813984",
@@ -1680,7 +1785,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813984"
   },
   {
-    "id": 11,
+    "id": 17,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210814291",
@@ -1695,7 +1800,22 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814291"
   },
   {
-    "id": 12,
+    "id": 18,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210814704",
+    "role": "Software Engineer II - Python",
+    "description": "Serve as an emerging member of an agile team to design and deliver market-leading technology products in a secure and scalable way",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Bengaluru, Karnataka, India",
+    "posting_date": "07-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814704"
+  },
+  {
+    "id": 19,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210806703",
@@ -1710,7 +1830,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806703"
   },
   {
-    "id": 13,
+    "id": 20,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210806746",
@@ -1725,7 +1845,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806746"
   },
   {
-    "id": 14,
+    "id": 21,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810487",
@@ -1740,7 +1860,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810487"
   },
   {
-    "id": 15,
+    "id": 22,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210788302",
@@ -1755,7 +1875,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788302"
   },
   {
-    "id": 16,
+    "id": 23,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210795355",
@@ -1770,7 +1890,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210795355"
   },
   {
-    "id": 17,
+    "id": 24,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210799154",
@@ -1785,7 +1905,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210799154"
   },
   {
-    "id": 18,
+    "id": 25,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210802523",
@@ -1800,7 +1920,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802523"
   },
   {
-    "id": 19,
+    "id": 26,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210808210",
@@ -1815,7 +1935,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808210"
   },
   {
-    "id": 20,
+    "id": 27,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210810331",
@@ -1830,7 +1950,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810331"
   },
   {
-    "id": 21,
+    "id": 28,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210811525",
@@ -1845,7 +1965,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811525"
   },
   {
-    "id": 22,
+    "id": 29,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210813882",
@@ -1860,7 +1980,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813882"
   },
   {
-    "id": 23,
+    "id": 30,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812256",
@@ -1875,7 +1995,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812256"
   },
   {
-    "id": 24,
+    "id": 31,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210780051",
@@ -1890,7 +2010,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780051"
   },
   {
-    "id": 25,
+    "id": 32,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210784443",
@@ -1905,7 +2025,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784443"
   },
   {
-    "id": 26,
+    "id": 33,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210794804",
@@ -1920,7 +2040,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210794804"
   },
   {
-    "id": 27,
+    "id": 34,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210796184",
@@ -1935,7 +2055,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796184"
   },
   {
-    "id": 28,
+    "id": 35,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809559",
@@ -1948,111 +2068,6 @@
     "job_family": "Software Engineering",
     "job_function": "Technology",
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809559"
-  },
-  {
-    "id": 29,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210811930",
-    "role": "Lead Software Engineer - Java Springboot with Cloud Platform",
-    "description": "Carry out critical tech solutions across multiple technical areas as an integral part of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "03-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811930"
-  },
-  {
-    "id": 30,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210812574",
-    "role": "Software Engineer III Java Spring Kafka support",
-    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "03-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812574"
-  },
-  {
-    "id": 31,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210813474",
-    "role": "Lead Software Engineer - Java/Python, AWS",
-    "description": "Lead design and delivery of critical tech solutions across multiple technical areas as an integral part of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "03-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813474"
-  },
-  {
-    "id": 32,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210806694",
-    "role": "Business Management-Analyst",
-    "description": "\ufeffLaunch your career as a Business Manager, where you will optimize business performance by helping to drive key initiatives.",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "02-12-2026",
-    "job_family": "Business Management",
-    "job_function": "Finance",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806694"
-  },
-  {
-    "id": 33,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210810703",
-    "role": "Product Director - Debit Product",
-    "description": "Define the product roadmap, inspire a high-performing team, and monitor market trends to shape product innovations",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "02-12-2026",
-    "job_family": "Product Management",
-    "job_function": "Product",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810703"
-  },
-  {
-    "id": 34,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210765001",
-    "role": "Lead Software Engineer",
-    "description": "Carry out critical tech solutions across multiple technical areas as an integral part of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "02-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210765001"
-  },
-  {
-    "id": 35,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210805023",
-    "role": "Software Engineer III - Learning Lead",
-    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "02-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805023"
   },
   {
     "id": 1,
@@ -2103,21 +2118,6 @@
     "id": 4,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
-    "job_id": "R-290359",
-    "role": "Senior Specialist, Product Management",
-    "description": "Senior Specialist, Product Management will drive product adoption and support sales expansion for Operational Reports across global regions. Collaborate with regional teams to align product capabilities with market needs. Ideal for candidates with product management experience in technology or data-driven solutions.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Gurgaon",
-    "posting_date": "07-12-2026",
-    "job_family": "Product",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-290359"
-  },
-  {
-    "id": 5,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
     "job_id": "R-291285",
     "role": "Lead Software Engineer",
     "description": "We are looking for a Lead Software Engineer to drive the analysis, design, and delivery of software solutions at Mastercard. You will collaborate with global teams, define technical requirements, and ensure high-quality standards. Ideal candidates bring strong expertise in Java, microservices, and experience in agile or waterfall environments.",
@@ -2130,22 +2130,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-291285"
   },
   {
-    "id": 6,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-291924",
-    "role": "Senior AI Product Ops",
-    "description": "Become part of our team as a Senior AI Product Ops specialist, overseeing the production monitoring and operational intelligence of AI agents. You will ensure agent reliability and safety, track key metrics, and provide production support. Ideal for candidates with strong analytical skills and experience in AI/ML or agentic systems.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "07-12-2026",
-    "job_family": "AI & Data",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-291924"
-  },
-  {
-    "id": 7,
+    "id": 5,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292448",
@@ -2160,7 +2145,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292448"
   },
   {
-    "id": 8,
+    "id": 6,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292569",
@@ -2173,6 +2158,36 @@
     "job_family": "AI & Data",
     "job_function": "JobFunction",
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292569"
+  },
+  {
+    "id": 7,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-290359",
+    "role": "Senior Specialist, Product Management",
+    "description": "Senior Specialist, Product Management will drive product adoption and support sales expansion for Operational Reports across global regions. Collaborate with regional teams to align product capabilities with market needs. Ideal for candidates with product management experience in technology or data-driven solutions.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "07-12-2026",
+    "job_family": "Product",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-290359"
+  },
+  {
+    "id": 8,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-291924",
+    "role": "Senior AI Product Ops",
+    "description": "Become part of our team as a Senior AI Product Ops specialist, overseeing the production monitoring and operational intelligence of AI agents. You will ensure agent reliability and safety, track key metrics, and provide production support. Ideal for candidates with strong analytical skills and experience in AI/ML or agentic systems.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "AI & Data",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-291924"
   },
   {
     "id": 9,
@@ -2193,6 +2208,141 @@
     "id": 10,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
+    "job_id": "R-277330",
+    "role": "Manager, Accounting - PM",
+    "description": "Perform and oversee complex accounting activities, including sub\u2011ledger accounting (SLA) and preparation of high\u2011level financial statements, in compliance with applicable accounting standards, regulat...",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "Finance",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-277330"
+  },
+  {
+    "id": 11,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-291345",
+    "role": "Director, Employment Tax",
+    "description": "Join our team as Director, Employment Tax, where you will lead global employment tax strategy and serve as a trusted advisor on complex tax matters. Drive compliance, risk mitigation, and operational efficiency across multiple jurisdictions. Ideal for experienced professionals with expertise in employment tax within multinational organisations.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "07-12-2026",
+    "job_family": "Finance",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-291345"
+  },
+  {
+    "id": 12,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-293224",
+    "role": "Senior Analyst, Financial Planning & Analysis",
+    "description": "We are expanding our team: As a Senior Analyst, Financial Planning & Analysis, you will lead revenue assurance projects, ensuring billing accuracy and driving revenue recovery. You will analyse data, resolve billing issues, and collaborate with cross-functional teams. Ideal candidates have strong analytical skills and experience in financial planning and revenue assurance.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "07-12-2026",
+    "job_family": "Finance",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-293224"
+  },
+  {
+    "id": 13,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-294115",
+    "role": "Senior Analyst -Financial Planning & Analysis - Automation",
+    "description": "Become part of our team as a Senior Analyst in Financial Planning & Analysis, where you will drive standardisation of reporting and develop advanced analytics tools. You will build machine learning solutions and centralised dashboards, collaborating with cross-functional teams. Ideal for candidates with strong analytical skills and experience in data management and automation.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "07-12-2026",
+    "job_family": "Finance",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-294115"
+  },
+  {
+    "id": 14,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-287852",
+    "role": "Senior Software Integration Engineer(Quality Engineer)",
+    "description": "We are looking for a Senior Software Integration Engineer to drive quality assurance and integration testing in complex technology environments. You will design and execute integration tests, collaborate with cross-functional teams, and support agile practices. Ideal candidates bring strong experience in QA, integration testing, and agile methodologies.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "Engineering",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-287852"
+  },
+  {
+    "id": 15,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-294542",
+    "role": "Senior Software Engineer",
+    "description": "We are looking for a Senior Software Engineer to drive customer experience strategy by designing and delivering secure, scalable AI-powered applications and backend services. You will independently translate business requirements into robust solutions, leveraging modern programming and AI tools. Ideal candidates have strong experience in enterprise software engineering and AI application development.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "Engineering",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-294542"
+  },
+  {
+    "id": 16,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-281852",
+    "role": "Lead Software Engineer",
+    "description": "We are currently hiring a Lead Software Engineer to architect and drive the Mastercard Merchant Acceptance Program. Lead the design of scalable, cloud-native solutions for global-scale fintech systems. Ideal for experienced professionals with deep expertise in microservices, cloud technologies, and financial systems.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "Engineering",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-281852"
+  },
+  {
+    "id": 17,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-293570",
+    "role": "Lead Software Engineer",
+    "description": "Become part of our team as a Lead Software Engineer, driving innovative and secure switching solutions for Mastercard\u2019s core products. Lead agile development, coach junior engineers, and design complex applications. Ideal for experienced software engineers with expertise in high-volume transaction processing systems and strong communication skills.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "Engineering",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-293570"
+  },
+  {
+    "id": 18,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-288167",
+    "role": "Manager, Software Engineering",
+    "description": "Take on the role of Manager, Software Engineering to lead technical and managerial teams within Mastercard\u2019s Network Solutions team. Oversee development, production support, and team collaboration, ensuring high-quality software delivery. Ideal for experienced engineers with strong Java, J2EE, Spring, and web services expertise.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune",
+    "posting_date": "07-12-2026",
+    "job_family": "Engineering",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-288167"
+  },
+  {
+    "id": 19,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
     "job_id": "R-292945",
     "role": "Principal Software Engineer - Applications Architect",
     "description": "Become part of our team as a Principal Software Engineer - Applications Architect, leading the architecture and delivery of secure, scalable payment-network services. Drive technical strategy, mentor engineers, and collaborate across teams. Ideal for experienced professionals with deep Java and microservices expertise in large-scale systems.",
@@ -2205,7 +2355,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292945"
   },
   {
-    "id": 11,
+    "id": 20,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293579",
@@ -2218,140 +2368,5 @@
     "job_family": "Engineering",
     "job_function": "JobFunction",
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293579"
-  },
-  {
-    "id": 12,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-274374",
-    "role": "Senior Software Engineer",
-    "description": "Own delivery of robust, secure, and high-performance software across backend platforms and frontend applications (React, TypeScript). Drive engineering excellence in coding standards, modular design,...",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "04-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-274374"
-  },
-  {
-    "id": 13,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-289596",
-    "role": "Senior Software Engineer (Database Developer)",
-    "description": "We are looking for a Senior Software Engineer (Database Developer) to design, develop, and maintain Oracle database solutions within a global, agile delivery model. You will collaborate with distributed teams to ensure high-availability, mission-critical systems. Ideal candidates have significant Oracle development experience and strong problem-solving skills.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "03-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-289596"
-  },
-  {
-    "id": 14,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-293570",
-    "role": "Lead Software Engineer",
-    "description": "Become part of our team as a Lead Software Engineer, driving innovative and secure switching solutions for Mastercard\u2019s core products. Lead agile development, coach junior engineers, and design complex applications. Ideal for experienced software engineers with expertise in high-volume transaction processing systems and strong communication skills.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "03-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-293570"
-  },
-  {
-    "id": 15,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-293737",
-    "role": "Director Software Engineering",
-    "description": "Join our team as Director Software Engineering to lead the development of secure, scalable, and resilient payment processing platforms. Drive engineering strategy, modernise legacy applications, and shape technical direction. Ideal for an experienced engineering leader with a strong background in distributed systems and enterprise application delivery.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "03-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-293737"
-  },
-  {
-    "id": 16,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-292842",
-    "role": "Senior Specialist, Strategy Pricing & Interchange",
-    "description": "We are currently hiring a Senior Specialist, Strategy Pricing & Interchange to drive value-based pricing strategies and analytics for Mastercard. You will design predictive models, analyse large datasets, and influence commercial decisions. Ideal candidates have strong experience in data science, pricing analytics, and advanced technical skills.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Gurgaon",
-    "posting_date": "02-12-2026",
-    "job_family": "Other",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-292842"
-  },
-  {
-    "id": 17,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-291715",
-    "role": "Senior Technical Program Manager",
-    "description": "Exciting opportunity for a Senior Technical Program Manager to drive quality assurance and automation strategies for digital payment solutions. Collaborate with engineers to ensure code coverage and performance, leveraging expertise in programming and testing. Ideal for candidates with strong experience in automation frameworks and leadership in technical project management.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "02-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-291715"
-  },
-  {
-    "id": 18,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-289419",
-    "role": "Lead Product Manager- Technical",
-    "description": "Lead the development and management of Mastercard Send\u2019s platform capabilities, driving innovative solutions for secure and fast money transfers. Collaborate with global stakeholders to deliver operational processes and product lifecycle management. Ideal for experienced product managers with a background in global payment services and strong leadership skills.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "02-12-2026",
-    "job_family": "Product",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-289419"
-  },
-  {
-    "id": 19,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-290805",
-    "role": "Manager, Accounting",
-    "description": "Become part of our team as Manager, Accounting, leading the end-to-end statutory reporting process for multiple entities. Oversee financial statement preparation, audit coordination, and process improvements. Ideal for experienced leaders in statutory reporting with strong technical expertise and a proven track record in managing audits.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "01-12-2026",
-    "job_family": "Finance",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-290805"
-  },
-  {
-    "id": 20,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-289579",
-    "role": "Lead Software Engineer",
-    "description": "Join us as a Lead Software Engineer to design, develop, and support payment processing applications and automation solutions. You will focus on Java development and automated validation of transaction flows, collaborating across global teams. Ideal for experienced Java developers with a strong background in automation and payment technologies.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "01-12-2026",
-    "job_family": "Engineering",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-289579"
   }
 ]
