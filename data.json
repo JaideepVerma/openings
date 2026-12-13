@@ -1,6 +1,6 @@
 [
   {
-    "id": 24,
+    "id": 23,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10595200",
@@ -30,7 +30,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10624110"
   },
   {
-    "id": 25,
+    "id": 24,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10561346",
@@ -45,7 +45,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10561346"
   },
   {
-    "id": 26,
+    "id": 25,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10567079",
@@ -60,7 +60,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10567079"
   },
   {
-    "id": 27,
+    "id": 26,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10567078",
@@ -93,21 +93,6 @@
     "id": 9,
     "company": "AMAZON",
     "industry": "FAANG",
-    "job_id": "10588429",
-    "role": "Senior Applied Scientist, Amazon Business - External Integrations",
-    "description": "Amazon Business System Integrations connects Amazon Business with millions of business users and thousands of partner procurement, ERP, and finance systems. We build the APIs, protocols, and agentic experiences that let customers buy on Amazon Business directly from the systems they already use. As an Applied Scientist on this team, you will own and advance the ML and GenAI capabilities that make these integrations smarter, faster, and more reliable. You will drive model accuracy, scientific innovation, and global scale across external systems integrations. Our work includes API-based and protocol-based shopping, such as punchout and emerging agent protocols, along with agentic interactions where buyers and AI agents search, compare, and purchase through natural language. It also covers partner onboarding and integration automation, mapping and normalizing catalog, product, and order data across many partner formats, and evaluation frameworks that measure the quality, accuracy, and latency of our agents. Key job responsibilities As an Applied Scientist on this team, you will work across three dimensions: Invent, Implement, and Influence. Invent: You bring deep domain knowledge and fluency with state-of-the-art scientific approaches and emerging research. You practice customer-obsessed science, working backwards from the needs of business buyers, procurement teams, and integration partners to extend or invent new ML approaches, even when no textbook solution exists. You design novel ML and LLM-based methods for agentic shopping, product search and matching, schema and data mapping across partner systems, and automated evaluation of agent quality. You help define the research agenda for our agentic and protocol-based capabilities, and you lead the scientific strategy for accurate, low-latency responses in conversational and API-driven procurement. You author or co-author articles for internal or external peer-reviewed venues when appropriate and not precluded by business considerations. Implement: The ML components you develop are integrated directly into production systems serving Amazon Business customers and partners worldwide. You make sound tradeoffs between accuracy and latency, innovation and stability, and short-term and long-term solutions, favoring reuse and established frameworks where appropriate. You make progress semi-autonomously with only occasional guidance, implement at the right level of complexity the first time, and evaluate emerging technologies, including LLMs and GenAI frameworks, largely on your own. You ensure your models and pipelines integrate robustly with catalog, offer, cart, order, and partner data sources and with the services that power external integrations. Influence: You contribute to planning for the team, including goals, priorities, and roadmaps for ML and GenAI capabilities. You lead the scientific strategy for expanding agentic and integration capabilities across new partners, protocols, and countries. You collaborate with engineering, product, and program teams across Amazon Business so that data integration and ML pipelines are robust and scale with adoption. You mentor scientists and engineers, champion best practices for the AI-Driven Development Life Cycle (AIDLC), and provide peer feedback on research methods and results. You help recruit bar-raising talent through interview drives, and you are visible in the broader scientific community as a subject matter expert, including serving as a Program Committee member or reviewer for peer-reviewed venues.",
-    "responsibilities": "responsibilities",
-    "qualifications": "- PhD, or Master's degree and 8+ years of applied research experience - Experience programming in Java, C++, Python or related language",
-    "location": "Hyderabad, Telangana, IND",
-    "posting_date": "23-10-2026",
-    "job_family": "Applied Science",
-    "job_function": "Job-Function",
-    "apply_link": "https://amazon.jobs/en/jobs/10588429"
-  },
-  {
-    "id": 10,
-    "company": "AMAZON",
-    "industry": "FAANG",
     "job_id": "10593723",
     "role": "Data Scientist II",
     "description": "Are you passionate about working with Amazon-scale data, advanced analytics, and data science? Do you love bringing data together from diverse systems and sources and working on innovative advanced analytics problems for creating deep understanding of customer behavior and generating actionable business insights? Does the idea of working closely with a team of highly experience machine-learning scientists and engineers excite you? We looking for an experienced, self-driven Data Scientist to help us synthesise data into knowledge for our Kindle Direct Publishing business. If you like working with data and want to harness the power of it to develop a deeper understanding of customer behaviour, identify opportunities, impact publishing workflow and influence the business strategy to develop products and features that have a direct impact on the creator and reader experience, this is the role for you! Key job responsibilities As Data Scientist, you will connect with world leaders in your field working on similar problems. You will be working with massive-scale data and providing analytic leadership to scientists, product managers, engineers using these data. You will leverage your knowledge in machine learning, advanced analytics, metrics, reporting, and analytic tooling/languages to analyze and translate the data into meaningful insights. You will closely collaborate with business, scientists, and engineers. You will have end-to-end ownership of operational and technical aspects of the insights you are building for the business, and will play an integral role in strategic decision-making. Further, you will build solutions leveraging advanced analytics that enable stakeholders to manage the business and make effective decisions, partner with internal teams to identify process and system improvement opportunities. About the team Minerva is a cross-functional science, analytics, and ML org of highly experienced scientists, BI/data engineers, and software engineers with a critical business mission making revolutionary leaps forward using massive-scale data with advanced analytics and machine learning and helping democratize the publishing industry. We build science-based systems for marketing and content-discovery for indie authors, fraud/abuse, and content risk for our publishing businesses. We also use science to optimize manufacturing, fulfillment, and quality processes.",
@@ -120,7 +105,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10593723"
   },
   {
-    "id": 11,
+    "id": 10,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10588349",
@@ -135,7 +120,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10588349"
   },
   {
-    "id": 12,
+    "id": 11,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10586334",
@@ -150,7 +135,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10586334"
   },
   {
-    "id": 13,
+    "id": 12,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10606534",
@@ -165,7 +150,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10606534"
   },
   {
-    "id": 14,
+    "id": 13,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10586531",
@@ -180,7 +165,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10586531"
   },
   {
-    "id": 15,
+    "id": 14,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10591594",
@@ -195,7 +180,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10591594"
   },
   {
-    "id": 28,
+    "id": 27,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10558453",
@@ -210,7 +195,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10558453"
   },
   {
-    "id": 16,
+    "id": 15,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10612911",
@@ -225,7 +210,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10612911"
   },
   {
-    "id": 29,
+    "id": 28,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10566507",
@@ -240,7 +225,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10566507"
   },
   {
-    "id": 30,
+    "id": 29,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10551517",
@@ -255,7 +240,22 @@
     "apply_link": "https://amazon.jobs/en/jobs/10551517"
   },
   {
-    "id": 17,
+    "id": 30,
+    "company": "AMAZON",
+    "industry": "FAANG",
+    "job_id": "10555817",
+    "role": "Applied Scientist, International Machine Learning",
+    "description": "Do you want to join an innovative team of scientists who use machine learning and statistical techniques to create state-of-the-art solutions for providing better value to Amazon\u2019s customers? Do you want to build and deploy advanced ML systems that help optimize millions of transactions every day? Are you excited by the prospect of analyzing and modeling terabytes of data to solve real-world problems? Do you like to own end-to-end business problems/metrics and directly impact the profitability of the company? Do you like to innovate and simplify? If yes, then you may be a great fit to join the Machine Learning team for International Emerging Stores (IES). Machine Learning, Big Data and related quantitative sciences have been strategic to Amazon from the early years. Amazon has been a pioneer in areas such as recommendation engines, ecommerce fraud detection and large-scale optimization of fulfillment center operations. As Amazon has rapidly grown and diversified, the opportunity for applying machine learning has exploded. We have a very broad collection of practical problems where machine learning systems can dramatically improve the customer experience, reduce cost, and drive speed and automation. These include product bundle recommendations for millions of products, safeguarding financial transactions across by building the risk models, improving catalog quality via extracting product attribute values from structured/unstructured data for millions of products, enhancing address quality by powering customer suggestions We are developing state-of-the-art machine learning solutions to accelerate the Amazon India growth story. Amazon is an exciting place to be at for a machine learning practitioner. We have the eagerness of a fresh startup to absorb machine learning solutions, and the scale of a mature firm to help support their development at the same time. As part of the International Machine Learning team, you will get to work alongside brilliant minds motivated to solve real-world machine learning problems that make a difference to millions of our customers. We encourage thought leadership and blue ocean thinking in ML. Key job responsibilities Use machine learning and analytical techniques to create scalable solutions for business problems Analyze and extract relevant information from large amounts of Amazon\u2019s historical business data to help automate and optimize key processes Design, develop, evaluate and deploy, innovative and highly scalable ML models Work closely with software engineering teams to drive real-time model implementations Work closely with business partners to identify problems and propose machine learning solutions Establish scalable, efficient, automated processes for large scale data analyses, model development, model validation and model maintenance Work proactively with engineering teams and product managers to evangelize new algorithms and drive the implementation of large-scale complex ML models in production Leading projects and mentoring other scientists, engineers in the use of ML techniques About the team International Machine Learning Team is responsible for building novel ML solutions across International Emerging Store (India, MENA, Far-East, LatAm) problems and impact the bottom-line and top-line of India business. Learn more about our team from https://www.amazon.science/working-at-amazon/how-rajeev-rastogis-machine-learning-team-in-india-develops-innovations-for-customers-worldwide",
+    "responsibilities": "responsibilities",
+    "qualifications": "- Experience programming in Java, C++, Python or related language - Experience with SQL and an RDBMS (e.g., Oracle) or Data Warehouse",
+    "location": "Gurugram, Haryana, IND",
+    "posting_date": "16-09-2026",
+    "job_family": "Applied Science",
+    "job_function": "Job-Function",
+    "apply_link": "https://amazon.jobs/en/jobs/10555817"
+  },
+  {
+    "id": 16,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10581129",
@@ -270,7 +270,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10581129"
   },
   {
-    "id": 18,
+    "id": 17,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10595857",
@@ -285,7 +285,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10595857"
   },
   {
-    "id": 19,
+    "id": 18,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10581128",
@@ -300,7 +300,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10581128"
   },
   {
-    "id": 20,
+    "id": 19,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10606600",
@@ -315,7 +315,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10606600"
   },
   {
-    "id": 21,
+    "id": 20,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10578603",
@@ -345,7 +345,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10621764"
   },
   {
-    "id": 22,
+    "id": 21,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10574677",
@@ -360,7 +360,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10574677"
   },
   {
-    "id": 23,
+    "id": 22,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10575126",
