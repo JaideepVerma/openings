@@ -1,6 +1,6 @@
 [
   {
-    "id": 23,
+    "id": 25,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10595200",
@@ -15,7 +15,22 @@
     "apply_link": "https://amazon.jobs/en/jobs/10595200"
   },
   {
-    "id": 24,
+    "id": 7,
+    "company": "AMAZON",
+    "industry": "FAANG",
+    "job_id": "10630642",
+    "role": "Applied Scientist II, International Seller Services",
+    "description": "At Amazon, we strive to be Earth's most customer-centric company, where customers can find and discover anything they want to buy online. Our mission in International Seller Services (ISS) is to provide technology solutions for improving the seller and customer experience, drive seller compliance, maximize seller success, and improve internal workforce productivity. Team's main focus is to build products that are scalable across different regions of the world, while working in partnership with ISS regional stakeholders and multiple partner teams across Amazon. As an Applied Scientist, you will be responsible for modeling complex problems, discovering insights, and building risk algorithms that identify opportunities through statistical models, machine learning, and visualization techniques to improve operational efficiency. As an Applied Scientist, you will leverage your expertise in Machine Learning, Natural Language Processing (NLP), and Large Language Models (LLM) to develop innovative solutions for Amazon's ISS team. You'll be responsible for modeling complex problems, building innovative algorithms, and discovering actionable insights through statistical models and visualization techniques to enhance operational efficiency in the e-commerce space. The role combines usage of latest AI technology with practical business applications, requiring someone passionate about transforming the way we interact with technology while delivering measurable impact through advanced analytics and machine learning solutions. You will need to collaborate effectively with business and product leaders within ISS and cross-functional teams to build scalable solutions against high organizational standards. The candidate should be able to apply a breadth of tools, data sources, and Data Science techniques to answer a wide range of high-impact business questions and proactively present new insights in concise and effective manner. The candidate should be an effective communicator capable of independently driving issues to resolution and communicating insights to non-technical audiences. This is a high impact role with goals that directly impacts the bottom line of the business. Responsibilities: - Analyze terabytes of data to define and deliver on complex analytical deep dives to unlock insights and build scalable solutions through science to ensure security of Amazon\u2019s platform and transactions Build Machine Learning and/or statistical models that evaluate the transaction legitimacy and track impact over time Ensure data quality throughout all stages of acquisition and processing, including data sourcing/collection, ground truth generation, normalization, transformation, and cross-lingual alignment/mapping Define and conduct experiments to validate/reject hypotheses, and communicate insights and recommendations to Product and Tech teams Develop efficient data querying infrastructure for both offline and online use cases Collaborate with cross-functional teams from multidisciplinary science, engineering and business backgrounds to enhance current automation processes Learn and understand a broad range of Amazon\u2019s data resources and know when, how, and which to use and which not to use. Maintain technical document and communicate results to diverse audiences with effective writing, visualizations, and presentations Key job responsibilities \u2022 You will extract huge volumes of data from various sources and construct complex analyses. \u2022 You should be detail-oriented and must have an aptitude for solving unstructured problems. You should work in a self-directed environment, own tasks and drive them to completion \u2022 You should have excellent business and communication skills to be able to work with business owners to develop and define key business questions and to build data sets that answer those questions. You own customer relationship about data and execute tasks that are manifestations of such ownership, like ensuring high data availability, low latency, documenting data details and transformations and handling user notifications and training \u2022 You will work with distributed machine learning and statistical algorithms upon a large Hadoop cluster to harness enormous volumes at scale to serve our customers A day in the life Push the boundaries of applied science - fine-tune large language models and develop novel NLP techniques to crack complex challenges in seller acquisition, content generation, and catalog understanding Work with data at massive scale - tap into some of the richest e-commerce datasets in the world to uncover patterns, generate insights, and drive real business impact Turn research into reality - prototype bold ideas, then partner with engineers to bring your models into production, balancing scientific rigor with real-world scalability Think globally, deliver worldwide - collaborate with leaders and teams across Europe, Japan, China, and Australia to build solutions that generalize across international marketplaces Solve problems that matter - translate ambiguous business challenges into well-scoped science problems that directly serve sellers and customers around the globe Collaborate with the best - engage in design reviews, contribute to technical thought leadership, and learn from a diverse community of world-class scientists and engineers Never stop learning - stay at the frontier of NLP, LLMs, and applied ML, bringing the latest research advances into your work Own your impact - operate with a customer-obsessed mindset where every model you build helps sellers thrive and expands selection for customers worldwide",
+    "responsibilities": "responsibilities",
+    "qualifications": "- 3+ years of building models for business application experience - Experience in patents or publications at top-tier peer-reviewed conferences or journals - Experience programming in Java, C++, Python or related language - Experience in any of the following areas: algorithms and data structures, parsing, numerical optimization, data mining, parallel and distributed computing, high-performance computing - Master's degree, or PhD",
+    "location": "Hyderabad, Telangana, IND",
+    "posting_date": "25-11-2026",
+    "job_family": "Applied Science",
+    "job_function": "Job-Function",
+    "apply_link": "https://amazon.jobs/en/jobs/10630642"
+  },
+  {
+    "id": 26,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10561346",
@@ -30,7 +45,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10561346"
   },
   {
-    "id": 25,
+    "id": 27,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10567079",
@@ -45,7 +60,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10567079"
   },
   {
-    "id": 26,
+    "id": 28,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10567078",
@@ -60,7 +75,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10567078"
   },
   {
-    "id": 8,
+    "id": 10,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10588430",
@@ -75,7 +90,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10588430"
   },
   {
-    "id": 9,
+    "id": 11,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10593723",
@@ -90,7 +105,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10593723"
   },
   {
-    "id": 10,
+    "id": 12,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10588349",
@@ -105,7 +120,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10588349"
   },
   {
-    "id": 11,
+    "id": 13,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10586334",
@@ -120,7 +135,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10586334"
   },
   {
-    "id": 12,
+    "id": 14,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10606534",
@@ -135,7 +150,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10606534"
   },
   {
-    "id": 13,
+    "id": 15,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10586531",
@@ -150,7 +165,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10586531"
   },
   {
-    "id": 14,
+    "id": 16,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10591594",
@@ -165,7 +180,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10591594"
   },
   {
-    "id": 27,
+    "id": 29,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10558453",
@@ -180,7 +195,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10558453"
   },
   {
-    "id": 15,
+    "id": 17,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10612911",
@@ -195,7 +210,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10612911"
   },
   {
-    "id": 28,
+    "id": 30,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10566507",
@@ -208,36 +223,6 @@
     "job_family": "Economist",
     "job_function": "Job-Function",
     "apply_link": "https://amazon.jobs/en/jobs/10566507"
-  },
-  {
-    "id": 29,
-    "company": "AMAZON",
-    "industry": "FAANG",
-    "job_id": "10551517",
-    "role": "Sr. Applied Scientist, Last Mile Science",
-    "description": "Have you ever ordered a product on Amazon and when that box with the smile arrived you wondered how it got to you so fast? Have you wondered where it came from and how much it cost Amazon to deliver it to you? If so, the WW Amazon Logistics, Business Analytics team is for you. We manage the delivery of tens of millions of products every week to Amazon\u2019s customers, achieving on-time delivery in a cost-effective manner. We are looking for an enthusiastic, customer obsessed, Sr. Applied Scientist with good analytical skills to help manage projects and operations, implement scheduling solutions, improve metrics, and develop scalable processes and tools. The primary role of an Operations Research Scientist within Amazon is to address business challenges through building a compelling case, and using data to influence change across the organization. This individual will be given responsibility on their first day to own those business challenges and the autonomy to think strategically and make data driven decisions. Decisions and tools made in this role will have significant impact to the customer experience, as it will have a major impact on how the final phase of delivery is done at Amazon. Ideal candidates will be a high potential, strategic and analytic graduate with a PhD in (Operations Research, Statistics, Engineering, and Supply Chain) ready for challenging opportunities in the core of our world class operations space. Great candidates have a history of operations research, and the ability to use data and research to make changes. This role requires robust program management skills and research science skills in order to act on research outcomes. This individual will need to be able to work with a team, but also be comfortable making decisions independently, in what is often times an ambiguous environment. Responsibilities may include: - Develop input and assumptions based preexisting models to estimate the costs and savings opportunities associated with varying levels of network growth and operations - Creating metrics to measure business performance, identify root causes and trends, and prescribe action plans - Managing multiple projects simultaneously - Working with technology teams and product managers to develop new tools and systems to support the growth of the business - Communicating with and supporting various internal stakeholders and external audiences",
-    "responsibilities": "responsibilities",
-    "qualifications": "- 5+ years of building machine learning models or developing algorithms for business application experience - PhD in engineering, technology, computer science, machine learning, robotics, operations research, statistics, mathematics or equivalent quantitative field, or Master's degree and 5+ years of building machine learning models for business application experience - Knowledge of programming languages such as C/C++, Python, Java or Perl - Experience with neural deep learning methods and machine learning",
-    "location": "Bengaluru, Karnataka, IND",
-    "posting_date": "17-09-2026",
-    "job_family": "Applied Science",
-    "job_function": "Job-Function",
-    "apply_link": "https://amazon.jobs/en/jobs/10551517"
-  },
-  {
-    "id": 30,
-    "company": "AMAZON",
-    "industry": "FAANG",
-    "job_id": "10555817",
-    "role": "Applied Scientist, International Machine Learning",
-    "description": "Do you want to join an innovative team of scientists who use machine learning and statistical techniques to create state-of-the-art solutions for providing better value to Amazon\u2019s customers? Do you want to build and deploy advanced ML systems that help optimize millions of transactions every day? Are you excited by the prospect of analyzing and modeling terabytes of data to solve real-world problems? Do you like to own end-to-end business problems/metrics and directly impact the profitability of the company? Do you like to innovate and simplify? If yes, then you may be a great fit to join the Machine Learning team for International Emerging Stores (IES). Machine Learning, Big Data and related quantitative sciences have been strategic to Amazon from the early years. Amazon has been a pioneer in areas such as recommendation engines, ecommerce fraud detection and large-scale optimization of fulfillment center operations. As Amazon has rapidly grown and diversified, the opportunity for applying machine learning has exploded. We have a very broad collection of practical problems where machine learning systems can dramatically improve the customer experience, reduce cost, and drive speed and automation. These include product bundle recommendations for millions of products, safeguarding financial transactions across by building the risk models, improving catalog quality via extracting product attribute values from structured/unstructured data for millions of products, enhancing address quality by powering customer suggestions We are developing state-of-the-art machine learning solutions to accelerate the Amazon India growth story. Amazon is an exciting place to be at for a machine learning practitioner. We have the eagerness of a fresh startup to absorb machine learning solutions, and the scale of a mature firm to help support their development at the same time. As part of the International Machine Learning team, you will get to work alongside brilliant minds motivated to solve real-world machine learning problems that make a difference to millions of our customers. We encourage thought leadership and blue ocean thinking in ML. Key job responsibilities Use machine learning and analytical techniques to create scalable solutions for business problems Analyze and extract relevant information from large amounts of Amazon\u2019s historical business data to help automate and optimize key processes Design, develop, evaluate and deploy, innovative and highly scalable ML models Work closely with software engineering teams to drive real-time model implementations Work closely with business partners to identify problems and propose machine learning solutions Establish scalable, efficient, automated processes for large scale data analyses, model development, model validation and model maintenance Work proactively with engineering teams and product managers to evangelize new algorithms and drive the implementation of large-scale complex ML models in production Leading projects and mentoring other scientists, engineers in the use of ML techniques About the team International Machine Learning Team is responsible for building novel ML solutions across International Emerging Store (India, MENA, Far-East, LatAm) problems and impact the bottom-line and top-line of India business. Learn more about our team from https://www.amazon.science/working-at-amazon/how-rajeev-rastogis-machine-learning-team-in-india-develops-innovations-for-customers-worldwide",
-    "responsibilities": "responsibilities",
-    "qualifications": "- Experience programming in Java, C++, Python or related language - Experience with SQL and an RDBMS (e.g., Oracle) or Data Warehouse",
-    "location": "Gurugram, Haryana, IND",
-    "posting_date": "16-09-2026",
-    "job_family": "Applied Science",
-    "job_function": "Job-Function",
-    "apply_link": "https://amazon.jobs/en/jobs/10555817"
   },
   {
     "id": 1,
@@ -255,7 +240,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10630090"
   },
   {
-    "id": 16,
+    "id": 18,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10581129",
@@ -285,7 +270,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10628121"
   },
   {
-    "id": 17,
+    "id": 19,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10595857",
@@ -300,7 +285,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10595857"
   },
   {
-    "id": 18,
+    "id": 20,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10581128",
@@ -315,7 +300,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10581128"
   },
   {
-    "id": 19,
+    "id": 21,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10606600",
@@ -330,7 +315,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10606600"
   },
   {
-    "id": 20,
+    "id": 22,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10578603",
@@ -348,6 +333,21 @@
     "id": 3,
     "company": "AMAZON",
     "industry": "FAANG",
+    "job_id": "10630315",
+    "role": "Senior Manager, Product Management, Technical, WW Vendor Experience",
+    "description": "Amazon's Worldwide Vendor Experience team is looking for a Senior Manager, Product Management - Technical to define and lead the next generation of financial experiences for the hundreds of thousands of vendors for Amazon's retail business globally. This is a rare opportunity to sit at the intersection of retail, financial technology, and Agentic AI, and to shape how businesses get paid, manage their cash, and do business with Amazon at a scale few companies can match. Financial technology is changing fast. AI agents are starting to run work that finance teams once did by hand, and businesses increasingly expect money to move with the speed, accuracy, and transparency of a consumer experience. You will own the vision for what this future looks like for Amazon's vendors: an experience built on unparalleled trust in every payment, where AI agents take on routine financial work so vendors can focus on growing their business. You will lead a team of product and program managers and partner with engineering, Finance, Retail, and Operations teams to turn that vision into experiences that are intuitive, intelligent, and delightful. Key job responsibilities - Own the end-to-end product vision and strategy for Vendor Financial Experience, working backwards from the needs of vendors across every category, geography, and business model. - Drive the next big innovations in financial technology for vendors, and define the roadmap for autonomous and semi-autonomous AI experiences that act on a vendor's behalf within the guardrails they set. - Earn vendors' trust in every financial interaction with Amazon by raising the bar on payment accuracy, timeliness, and transparency. - Bring financial answers and actions to vendors wherever they work, from Amazon's own portals and assistants to the AI tools and business systems vendors already use. - Hire, coach, and grow a high-performing team of product and program managers, setting a high hiring bar and developing future leaders. - Lead cross-functional alignment across engineering, Finance, Retail, and Operations to prioritize, scope, and deliver high-impact initiatives. - Define and track success metrics for vendor trust, satisfaction, and automation, and use data to continuously iterate and improve. - Influence senior leadership by writing compelling narratives, presenting to Directors and VPs, and earning trust through rigorous thinking and clear communication. - Stay ahead of the curve on AI, payments, and B2B financial technology trends, so Amazon remains the best place for vendors to build and grow their business. A day in the life You start the morning reviewing vendor feedback with your team to understand what keeps a vendor's finance team up at night. By midday, you are in a working session with engineering to imagine how an AI agent could handle a task that takes vendors hours today. In the afternoon, you present a multi-year strategy to senior leadership, making the case for how Amazon can set the standard for financial experiences between businesses. No two days are the same, and that is exactly the point. About the team Vendors are the backbone of Amazon's retail business. When vendors succeed, customers win. The WW Vendor Experience team drives the vendor experience by influencing product roadmaps across multiple VP organizations. Vendor Financial Experience partners closely with Amazon's financial technology teams to reinvent how vendors get paid and manage their finances with Amazon. This role gives you the opportunity to directly improve the experience of hundreds of thousands of businesses worldwide, with the scope, the team, and the mandate to think big and move fast.",
+    "responsibilities": "responsibilities",
+    "qualifications": "- 6+ years of team management experience - Bachelor's degree - Experience owning/driving roadmap strategy and definition - Experience with feature delivery and tradeoffs of a product",
+    "location": "Bengaluru, Karnataka, IND",
+    "posting_date": "11-12-2026",
+    "job_family": "Product Management - Technical",
+    "job_function": "Job-Function",
+    "apply_link": "https://amazon.jobs/en/jobs/10630315"
+  },
+  {
+    "id": 4,
+    "company": "AMAZON",
+    "industry": "FAANG",
     "job_id": "10621764",
     "role": "Manager III, Applied Science, Alexa Sensitive Content Intelligence (ASCI)",
     "description": "Amazon is building the next generation of AI-powered experiences. These include Alexa+, our generative AI\u2013based virtual assistant, and private AI assistants such as Bee. They aim to be more conversational, personalized and proactive for customers. The Alexa Sensitive Content Intelligence (ASCI) team builds responsible AI (RAI) solutions for these products, so they can share useful information and act on customers' behalf responsibly. We are looking for an experienced Manager, Applied Science with a strong background in NLP and/or CV. You will lead a team that designs and builds generative AI\u2013based ML solutions for RAI across languages, countries and agentic AI products. As a Manager, Applied Science, you will lead a team of exceptional scientists building RAI solutions agentic AI products. Your team will develop novel algorithms and modeling techniques that advance the state of the art in NLP, CV and generative AI. You will work in a fast-paced organization where scientists, engineers and product managers build customer-facing experiences together. You will mentor scientists and raise the bar for scientific research at Amazon. Your work will help millions of customers trust AI assistants and agents that understand language and vision and act on their behalf. We are looking for a leader with strong technical experience and a passion for building science-driven solutions in a fast-paced environment. You should have a good understanding of Artificial Intelligence (AI), Natural Language Understanding (NLU), Machine Learning (ML), large language models (LLMs) and agentic AI, and know where to apply them in different business cases. You will use deep technical expertise, a sound grasp of Computer Science fundamentals and practical experience with large-scale distributed systems to create reliable, scalable, high-performance products. Beyond technical depth, you must have exceptional communication skills and know how to influence key stakeholders. You will join a select group of people making history with one of the most highly rated products in Amazon's history. If you want a challenging, innovative role where you can solve important problems while growing as a leader, this may be the place for you. Key job responsibilities - Define and own the scientific roadmap for your team, aligning research priorities with organizational goals and annual planning processes to maximize business impact. - Lead, mentor, and grow a team of applied scientists, machine learning engineers, and analysts \u2014 creating an environment where team members develop their skills, take smart risks, and deliver high-quality work. - Partner with engineering, product, and business stakeholders to translate complex scientific research into production-ready models and actionable insights, ensuring solutions meet both technical and business requirements. - Evaluate and improve machine learning model performance using rigorous experimentation, feature engineering, and data-modeling techniques, while determining when and how to integrate generative AI tools to augment team productivity. - Communicate scientific strategy, results, and trade-offs clearly to technical and non-technical audiences through well-structured narratives and presentations, driving alignment and informed decision-making across teams. A day in the life As a Manager, Applied Science on the ASCI team, you'll lead scientists and ML engineers who build AI systems that keep agentic AI systems safe and trustworthy for millions of users worldwide. You'll combine technical leadership with strategic decisions, working with product teams, policy experts and data annotators to deliver engaging, safe experiences across Amazon devices. You'll keep up with advances in generative AI to design, develop and own state-of-the-art NLP and CV solutions. You'll coach scientists to spot and reduce risks early and to build more robust ML systems. You'll balance near-term delivery with long-term innovation so solutions stay robust, interpretable and scalable. Your work directly affects delivery reliability, cost efficiency and customer experience at massive scale. About the team The mission of the ASCI team is to (1) minimize negative surprises to customers caused by sensitive content, (2) detect and prevent potential brand-damaging interactions, and (3) build customer trust through appropriate interactions on sensitive topics. \"Sensitive content\" covers a wide range of categories, such as offensive content (e.g., hate speech, racist speech), profanity, content suitable only for certain age groups, and politically or religiously polarizing content. \"Content\" means any material Alexa exposes to customers, in both 1P and 3P experiences, including text, speech, audio and video.",
@@ -360,7 +360,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10621764"
   },
   {
-    "id": 21,
+    "id": 23,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10574677",
@@ -375,7 +375,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10574677"
   },
   {
-    "id": 22,
+    "id": 24,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10575126",
@@ -390,7 +390,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10575126"
   },
   {
-    "id": 6,
+    "id": 8,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10611189",
@@ -405,7 +405,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10611189"
   },
   {
-    "id": 4,
+    "id": 5,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10621955",
@@ -420,7 +420,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10621955"
   },
   {
-    "id": 7,
+    "id": 9,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10596214",
@@ -435,7 +435,7 @@
     "apply_link": "https://amazon.jobs/en/jobs/10596214"
   },
   {
-    "id": 5,
+    "id": 6,
     "company": "AMAZON",
     "industry": "FAANG",
     "job_id": "10621042",
@@ -453,6 +453,51 @@
     "id": 1,
     "company": "ZS",
     "industry": "Business Consulting and Services",
+    "job_id": "68387",
+    "role": "Technology Consulting Manager - AI Engineering",
+    "description": "description",
+    "responsibilities": "resp1",
+    "qualifications": "resp2",
+    "location": "Pune",
+    "posting_date": "16-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://jobs.zs.com/all/jobs/68387"
+  },
+  {
+    "id": 2,
+    "company": "ZS",
+    "industry": "Business Consulting and Services",
+    "job_id": "88872",
+    "role": "Cloud Administrator",
+    "description": "description",
+    "responsibilities": "resp1",
+    "qualifications": "resp2",
+    "location": "Pune",
+    "posting_date": "16-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://jobs.zs.com/all/jobs/88872"
+  },
+  {
+    "id": 3,
+    "company": "ZS",
+    "industry": "Business Consulting and Services",
+    "job_id": "92106",
+    "role": "Technology Consulting Manager - Supply Chain & Manufacturing",
+    "description": "description",
+    "responsibilities": "resp1",
+    "qualifications": "resp2",
+    "location": "Pune",
+    "posting_date": "16-12-2026",
+    "job_family": "JobFamily",
+    "job_function": "JobFunction",
+    "apply_link": "https://jobs.zs.com/all/jobs/92106"
+  },
+  {
+    "id": 4,
+    "company": "ZS",
+    "industry": "Business Consulting and Services",
     "job_id": "88641",
     "role": "Social Impact Manager",
     "description": "description",
@@ -465,7 +510,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/88641"
   },
   {
-    "id": 2,
+    "id": 5,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "92964",
@@ -480,7 +525,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/92964"
   },
   {
-    "id": 3,
+    "id": 6,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "61879",
@@ -495,7 +540,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/61879"
   },
   {
-    "id": 4,
+    "id": 7,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "93162",
@@ -510,7 +555,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/93162"
   },
   {
-    "id": 5,
+    "id": 8,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "32706",
@@ -525,7 +570,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/32706"
   },
   {
-    "id": 6,
+    "id": 9,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "61878",
@@ -540,7 +585,7 @@
     "apply_link": "https://jobs.zs.com/all/jobs/61878"
   },
   {
-    "id": 7,
+    "id": 10,
     "company": "ZS",
     "industry": "Business Consulting and Services",
     "job_id": "92535",
@@ -553,51 +598,6 @@
     "job_family": "JobFamily",
     "job_function": "JobFunction",
     "apply_link": "https://jobs.zs.com/all/jobs/92535"
-  },
-  {
-    "id": 8,
-    "company": "ZS",
-    "industry": "Business Consulting and Services",
-    "job_id": "91578",
-    "role": "Business Technology Solutions Consultant",
-    "description": "description",
-    "responsibilities": "resp1",
-    "qualifications": "resp2",
-    "location": "Gurugram",
-    "posting_date": "10-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://jobs.zs.com/all/jobs/91578"
-  },
-  {
-    "id": 9,
-    "company": "ZS",
-    "industry": "Business Consulting and Services",
-    "job_id": "91776",
-    "role": "Senior Administrative Assistant",
-    "description": "description",
-    "responsibilities": "resp1",
-    "qualifications": "resp2",
-    "location": "Bengaluru",
-    "posting_date": "09-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://jobs.zs.com/all/jobs/91776"
-  },
-  {
-    "id": 10,
-    "company": "ZS",
-    "industry": "Business Consulting and Services",
-    "job_id": "68118",
-    "role": "Strategy & Operations Consultant",
-    "description": "description",
-    "responsibilities": "resp1",
-    "qualifications": "resp2",
-    "location": "Gurugram",
-    "posting_date": "07-12-2026",
-    "job_family": "JobFamily",
-    "job_function": "JobFunction",
-    "apply_link": "https://jobs.zs.com/all/jobs/68118"
   },
   {
     "id": 4,
@@ -765,6 +765,21 @@
     "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist-I--Python-_R173660/apply"
   },
   {
+    "id": 1,
+    "company": "ADOBE",
+    "industry": "FAANG",
+    "job_id": "R173824",
+    "role": "Software Quality Engineer 3",
+    "description": "description",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Bangalore",
+    "posting_date": "16-12-2026",
+    "job_family": "Engineering and Product",
+    "job_function": "JobFunction",
+    "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Bangalore/Software-Quality-Engineer-3_R173824/apply"
+  },
+  {
     "id": 11,
     "company": "ADOBE",
     "industry": "FAANG",
@@ -778,21 +793,6 @@
     "job_family": "Design",
     "job_function": "JobFunction",
     "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Computer-Scientist---II_R172286/apply"
-  },
-  {
-    "id": 1,
-    "company": "ADOBE",
-    "industry": "FAANG",
-    "job_id": "R171487",
-    "role": "Machine Learning Engineer 3",
-    "description": "description",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Noida",
-    "posting_date": "14-12-2026",
-    "job_family": "Engineering and Product",
-    "job_function": "JobFunction",
-    "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Machine-Learning-Engineer-3_R171487-1/apply"
   },
   {
     "id": 2,
@@ -855,7 +855,37 @@
     "apply_link": "https://morganstanley.eightfold.ai/careers?source=mscom&start=0&pid=549799918919"
   },
   {
+    "id": 1,
+    "company": "Barclays",
+    "industry": "Financial Services",
+    "job_id": "99433631856",
+    "role": "Data Analyst",
+    "description": "description...",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune, India",
+    "posting_date": "15-12-2026",
+    "job_family": "JobFamily...",
+    "job_function": "JobFunction...",
+    "apply_link": "https://search.jobs.barclays/job/pune/data-analyst/13015/99433631856"
+  },
+  {
     "id": 2,
+    "company": "Barclays",
+    "industry": "Financial Services",
+    "job_id": "98815634656",
+    "role": "Data Scientist",
+    "description": "description...",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurugram, India",
+    "posting_date": "15-12-2026",
+    "job_family": "JobFamily...",
+    "job_function": "JobFunction...",
+    "apply_link": "https://search.jobs.barclays/job/gurugram/data-scientist/13015/98815634656"
+  },
+  {
+    "id": 4,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "90610471776",
@@ -870,7 +900,7 @@
     "apply_link": "https://search.jobs.barclays/job/noida/mlops-engineer/13015/90610471776"
   },
   {
-    "id": 3,
+    "id": 5,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "104590471008",
@@ -885,7 +915,7 @@
     "apply_link": "https://search.jobs.barclays/job/noida/senior-mi-and-reporting-manager/13015/104590471008"
   },
   {
-    "id": 1,
+    "id": 3,
     "company": "Barclays",
     "industry": "Financial Services",
     "job_id": "98454881152",
@@ -900,22 +930,142 @@
     "apply_link": "https://search.jobs.barclays/job/gurugram/decision-analyst/13015/98454881152"
   },
   {
-    "id": 4,
-    "company": "Barclays",
+    "id": 1,
+    "company": "JPMC",
     "industry": "Financial Services",
-    "job_id": "104348341776",
-    "role": "Senior Business Analyst",
-    "description": "description...",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune, India",
-    "posting_date": "07-12-2026",
-    "job_family": "JobFamily...",
-    "job_function": "JobFunction...",
-    "apply_link": "https://search.jobs.barclays/job/pune/senior-business-analyst/13015/104348341776"
+    "job_id": "210788302",
+    "role": "Senior Lead Site Reliability Engineer - Cloud Data & Databricks",
+    "description": "Drive reliability and innovation for cloud data platforms as a Senior Lead SRE, advancing AIML Data Platforms at JPMorgan Chase.",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210788302"
   },
   {
-    "id": 1,
+    "id": 2,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210802831",
+    "role": "Software Engineer III - Fullstack Business Banking",
+    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802831"
+  },
+  {
+    "id": 3,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210808645",
+    "role": "Site Reliability Engineer II",
+    "description": "Work in technology while increasing your knowledge and skillsets at one of the world's leading organizations",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Mumbai, Maharashtra, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808645"
+  },
+  {
+    "id": 4,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210810489",
+    "role": "Software Engineer III -Java, React, Cloud",
+    "description": "Design and deliver secure, scalable, market-leading technology products as a senior member of an agile team.",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210810489"
+  },
+  {
+    "id": 5,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210813199",
+    "role": "Software Engineer II - C#, .NET Core",
+    "description": "Serve as an emerging member of an agile team to design and deliver market-leading technology products in a secure and scalable way",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Bengaluru, Karnataka, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813199"
+  },
+  {
+    "id": 6,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210814716",
+    "role": "Software Engineer III - Java , AWS,  Automation Testing",
+    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814716"
+  },
+  {
+    "id": 7,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210816210",
+    "role": "Software Engineer III - JavaFullStack, React, AWS",
+    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816210"
+  },
+  {
+    "id": 8,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210816474",
+    "role": "Software Engineer III - JavaFullStack, React, AWS",
+    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Hyderabad, Telangana, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816474"
+  },
+  {
+    "id": 9,
+    "company": "JPMC",
+    "industry": "Financial Services",
+    "job_id": "210817290",
+    "role": "Software Engineer II - AWS",
+    "description": "Serve as an emerging member of an agile team to design and deliver market-leading technology products in a secure and scalable way",
+    "responsibilities": null,
+    "qualifications": null,
+    "location": "Mumbai, Maharashtra, India",
+    "posting_date": "16-12-2026",
+    "job_family": "Software Engineering",
+    "job_function": "Technology",
+    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817290"
+  },
+  {
+    "id": 10,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812487",
@@ -930,7 +1080,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812487"
   },
   {
-    "id": 2,
+    "id": 11,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210815784",
@@ -945,22 +1095,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815784"
   },
   {
-    "id": 3,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210813933",
-    "role": "Product Manager",
-    "description": "Be a leader committed to understanding customer needs with your advanced knowledge of product development, design, and data analytics. ",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "15-12-2026",
-    "job_family": "Product Management",
-    "job_function": "Product",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813933"
-  },
-  {
-    "id": 4,
+    "id": 12,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816522",
@@ -975,7 +1110,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816522"
   },
   {
-    "id": 5,
+    "id": 13,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816523",
@@ -990,7 +1125,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816523"
   },
   {
-    "id": 6,
+    "id": 14,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210792004",
@@ -1005,7 +1140,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210792004"
   },
   {
-    "id": 7,
+    "id": 15,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210805374",
@@ -1020,7 +1155,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805374"
   },
   {
-    "id": 8,
+    "id": 16,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210806736",
@@ -1035,22 +1170,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806736"
   },
   {
-    "id": 9,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210807064",
-    "role": "Software Engineer III - Java",
-    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "15-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807064"
-  },
-  {
-    "id": 10,
+    "id": 17,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210809302",
@@ -1065,7 +1185,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809302"
   },
   {
-    "id": 11,
+    "id": 18,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210811681",
@@ -1080,7 +1200,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811681"
   },
   {
-    "id": 12,
+    "id": 19,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210811917",
@@ -1095,7 +1215,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811917"
   },
   {
-    "id": 13,
+    "id": 20,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210812252",
@@ -1110,7 +1230,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210812252"
   },
   {
-    "id": 14,
+    "id": 21,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210813946",
@@ -1125,7 +1245,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813946"
   },
   {
-    "id": 15,
+    "id": 22,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210814854",
@@ -1140,7 +1260,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814854"
   },
   {
-    "id": 16,
+    "id": 23,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210815065",
@@ -1155,7 +1275,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815065"
   },
   {
-    "id": 17,
+    "id": 24,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816173",
@@ -1170,37 +1290,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816173"
   },
   {
-    "id": 18,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210816475",
-    "role": "Software Engineer III - Java React AWS",
-    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "15-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816475"
-  },
-  {
-    "id": 19,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210816473",
-    "role": "Software Engineer III - Java React AWS",
-    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "15-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816473"
-  },
-  {
-    "id": 20,
+    "id": 25,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816538",
@@ -1215,7 +1305,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816538"
   },
   {
-    "id": 21,
+    "id": 26,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816539",
@@ -1230,7 +1320,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816539"
   },
   {
-    "id": 22,
+    "id": 27,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816541",
@@ -1245,22 +1335,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816541"
   },
   {
-    "id": 23,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210816550",
-    "role": "Software Engineer III - Java, AWS",
-    "description": "Design and deliver market-leading technology products in a secure and scalable way as a seasoned member of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Hyderabad, Telangana, India",
-    "posting_date": "15-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816550"
-  },
-  {
-    "id": 24,
+    "id": 28,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210816571",
@@ -1275,7 +1350,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816571"
   },
   {
-    "id": 25,
+    "id": 29,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210801374",
@@ -1290,7 +1365,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801374"
   },
   {
-    "id": 26,
+    "id": 30,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210814715",
@@ -1305,7 +1380,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814715"
   },
   {
-    "id": 27,
+    "id": 31,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210760559",
@@ -1320,7 +1395,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210760559"
   },
   {
-    "id": 28,
+    "id": 32,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210793932",
@@ -1335,7 +1410,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793932"
   },
   {
-    "id": 29,
+    "id": 33,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210801177",
@@ -1350,7 +1425,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801177"
   },
   {
-    "id": 30,
+    "id": 34,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210803212",
@@ -1365,22 +1440,7 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803212"
   },
   {
-    "id": 31,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210803977",
-    "role": "Lead Site Reliability Engineer",
-    "description": "Lead and conduct resiliency design reviews, break up complex problems, and act as a technical lead for medium to large sized products",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "14-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803977"
-  },
-  {
-    "id": 32,
+    "id": 35,
     "company": "JPMC",
     "industry": "Financial Services",
     "job_id": "210805731",
@@ -1395,52 +1455,52 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210805731"
   },
   {
-    "id": 33,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210807410",
-    "role": "Software Engineer II - Java/DevOps",
-    "description": "Serve as an emerging member of an agile team to design and deliver market-leading technology products in a secure and scalable way",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "14-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807410"
-  },
-  {
-    "id": 34,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210808681",
-    "role": "Site Reliability Engineer II",
-    "description": "Work in technology while increasing your knowledge and skillsets at one of the world's leading organizations",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Mumbai, Maharashtra, India",
-    "posting_date": "14-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808681"
-  },
-  {
-    "id": 35,
-    "company": "JPMC",
-    "industry": "Financial Services",
-    "job_id": "210808750",
-    "role": "Lead Software Engineer -  Python, Kubernetes, Terraform, System Design, AI Agentic Skills",
-    "description": "Carry out critical tech solutions across multiple technical areas as an integral part of an agile team",
-    "responsibilities": null,
-    "qualifications": null,
-    "location": "Bengaluru, Karnataka, India",
-    "posting_date": "14-12-2026",
-    "job_family": "Software Engineering",
-    "job_function": "Technology",
-    "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808750"
-  },
-  {
     "id": 1,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-292041",
+    "role": "Lead Data Engineer",
+    "description": "We are expanding our team: As a Lead Data Engineer, you will drive technical direction and design standards for data platforms, guiding a team to deliver high-quality engineering solutions. This senior role requires deep expertise in Databricks, Spark, Python, and CI/CD, ideal for experienced professionals with strong leadership skills.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Hyderabad",
+    "posting_date": "16-12-2026",
+    "job_family": "AI & Data",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-292041"
+  },
+  {
+    "id": 2,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-292223",
+    "role": "Graphic Designer (Consultant)-1",
+    "description": "Exciting opportunity for a Graphic Designer (Consultant) to contribute to Mastercard\u2019s marketing campaigns, collaborating with creative teams to deliver engaging, on-brand content. Manage multiple project deliverables in a fast-paced environment, requiring strong design skills and experience with Adobe Creative Suite. Ideal for candidates with a creative portfolio and experience in UX/UI and social media campaigns.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "16-12-2026",
+    "job_family": "Consulting",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-292223"
+  },
+  {
+    "id": 3,
+    "company": "MasterCard",
+    "industry": "IT Services and Consulting",
+    "job_id": "R-292842",
+    "role": "Senior Specialist, Strategy Pricing & Interchange",
+    "description": "We are looking for a Senior Specialist, Strategy Pricing & Interchange to drive value-based pricing strategies and analytics for Mastercard. You will design predictive models, develop pricing frameworks, and influence commercial decisions. Ideal candidates have strong experience in data science, pricing analytics, and advanced analytics.",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurgaon",
+    "posting_date": "16-12-2026",
+    "job_family": "Other",
+    "job_function": "JobFunction",
+    "apply_link": "https://careers.mastercard.com/us/en/job/R-292842"
+  },
+  {
+    "id": 4,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-296406",
@@ -1455,7 +1515,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-296406"
   },
   {
-    "id": 2,
+    "id": 5,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292981",
@@ -1470,7 +1530,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292981"
   },
   {
-    "id": 3,
+    "id": 6,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294542",
@@ -1485,7 +1545,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294542"
   },
   {
-    "id": 4,
+    "id": 7,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294983",
@@ -1500,22 +1560,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294983"
   },
   {
-    "id": 5,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-296577",
-    "role": "Vice President, Account Management",
-    "description": "Seeking an accomplished payments leader to drive Mastercard\u2019s Acquirers and Payment Aggregators portfolio in India. Lead strategic account management, shape commercial priorities, and build deep partnerships with key customers. Ideal for experienced professionals with a strong background in payments, banking, or fintech and proven leadership in complex portfolios.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Mumbai",
-    "posting_date": "14-12-2026",
-    "job_family": "Sales",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-296577"
-  },
-  {
-    "id": 6,
+    "id": 8,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292040",
@@ -1530,7 +1575,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292040"
   },
   {
-    "id": 7,
+    "id": 9,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292058",
@@ -1545,22 +1590,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292058"
   },
   {
-    "id": 8,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-295601",
-    "role": "Analyst, Legal Compliance \u2013 Sanctions Monitoring",
-    "description": "We are looking for an Analyst, Legal Compliance \u2013 Sanctions Monitoring to support critical sanctions monitoring activities, including OFAC designation analytics and merchant monitoring. The role requires strong analytical skills and experience in sanctions or financial crime compliance, ideal for candidates with 3\u20135 years\u2019 relevant experience.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "11-12-2026",
-    "job_family": "Legal and Compliance",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-295601"
-  },
-  {
-    "id": 9,
+    "id": 10,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289206",
@@ -1575,7 +1605,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289206"
   },
   {
-    "id": 10,
+    "id": 11,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293061",
@@ -1590,7 +1620,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293061"
   },
   {
-    "id": 11,
+    "id": 12,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-293062",
@@ -1605,7 +1635,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-293062"
   },
   {
-    "id": 12,
+    "id": 13,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-296154",
@@ -1620,7 +1650,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-296154"
   },
   {
-    "id": 13,
+    "id": 14,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294362",
@@ -1635,7 +1665,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294362"
   },
   {
-    "id": 14,
+    "id": 15,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294070",
@@ -1650,7 +1680,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294070"
   },
   {
-    "id": 15,
+    "id": 16,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-289610",
@@ -1665,7 +1695,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-289610"
   },
   {
-    "id": 16,
+    "id": 17,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294273",
@@ -1680,7 +1710,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294273"
   },
   {
-    "id": 17,
+    "id": 18,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-296398",
@@ -1695,7 +1725,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-296398"
   },
   {
-    "id": 18,
+    "id": 19,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-292225",
@@ -1710,7 +1740,7 @@
     "apply_link": "https://careers.mastercard.com/us/en/job/R-292225"
   },
   {
-    "id": 19,
+    "id": 20,
     "company": "MasterCard",
     "industry": "IT Services and Consulting",
     "job_id": "R-294357",
@@ -1723,20 +1753,5 @@
     "job_family": "Engineering",
     "job_function": "JobFunction",
     "apply_link": "https://careers.mastercard.com/us/en/job/R-294357"
-  },
-  {
-    "id": 20,
-    "company": "MasterCard",
-    "industry": "IT Services and Consulting",
-    "job_id": "R-292073",
-    "role": "Specialist, Implementation",
-    "description": "We are currently hiring a Specialist, Implementation to act as the central point of contact for customers and Mastercard representatives during end-to-end processing implementation projects. You will provide testing expertise, support key projects, and guide customers through implementation activities. Ideal candidates have IT system knowledge and experience in payment transaction processing.",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune",
-    "posting_date": "08-12-2026",
-    "job_family": "Product",
-    "job_function": "JobFunction",
-    "apply_link": "https://careers.mastercard.com/us/en/job/R-292073"
   }
 ]
