@@ -525,36 +525,6 @@
     "apply_link": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210820256"
   },
   {
-    "id": 2,
-    "company": "Barclays",
-    "industry": "Financial Services",
-    "job_id": "104348341776",
-    "role": "Senior Business Analyst",
-    "description": "description...",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Pune, India",
-    "posting_date": "30-12-2026",
-    "job_family": "JobFamily...",
-    "job_function": "JobFunction...",
-    "apply_link": "https://search.jobs.barclays/job/pune/senior-business-analyst/13015/104348341776"
-  },
-  {
-    "id": 1,
-    "company": "Barclays",
-    "industry": "Financial Services",
-    "job_id": "105014422480",
-    "role": "Senior Data Scientist - AI in Operations",
-    "description": "description...",
-    "responsibilities": "responsibilities",
-    "qualifications": "qualifications",
-    "location": "Gurugram, India",
-    "posting_date": "23-12-2026",
-    "job_family": "JobFamily...",
-    "job_function": "JobFunction...",
-    "apply_link": "https://search.jobs.barclays/job/gurugram/senior-data-scientist-ai-in-operations/13015/105014422480"
-  },
-  {
     "id": 3,
     "company": "ADOBE",
     "industry": "FAANG",
@@ -748,6 +718,36 @@
     "job_family": "Design",
     "job_function": "JobFunction",
     "apply_link": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Noida/Mgr--Software-Development_R172270/apply"
+  },
+  {
+    "id": 2,
+    "company": "Barclays",
+    "industry": "Financial Services",
+    "job_id": "104348341776",
+    "role": "Senior Business Analyst",
+    "description": "description...",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Pune, India",
+    "posting_date": "30-12-2026",
+    "job_family": "JobFamily...",
+    "job_function": "JobFunction...",
+    "apply_link": "https://search.jobs.barclays/job/pune/senior-business-analyst/13015/104348341776"
+  },
+  {
+    "id": 1,
+    "company": "Barclays",
+    "industry": "Financial Services",
+    "job_id": "105014422480",
+    "role": "Senior Data Scientist - AI in Operations",
+    "description": "description...",
+    "responsibilities": "responsibilities",
+    "qualifications": "qualifications",
+    "location": "Gurugram, India",
+    "posting_date": "23-12-2026",
+    "job_family": "JobFamily...",
+    "job_function": "JobFunction...",
+    "apply_link": "https://search.jobs.barclays/job/gurugram/senior-data-scientist-ai-in-operations/13015/105014422480"
   },
   {
     "id": 12,
